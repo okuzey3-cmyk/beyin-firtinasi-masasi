@@ -1,0 +1,86 @@
+{
+  "id": "2026-11-29",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-11-29",
+  "olusturma": "2026-11-29T16:12+03:00",
+  "karar": {
+    "baslik": "Taşıma Kiti Komisyon Platformu",
+    "tek_cumle": "Kullanılmayan kutuları ve ambalajları toplayıp, komisyonlu eşleştirme ile doğrudan alıcı‑satıcıya satıyoruz.",
+    "nasil_para_kazanir": "Her başarılı eşleşmeden yüzde 15‑20 komisyon alınır, bakkallar ve taşıma maliyetleri alıcı tarafından karşılanır.",
+    "kime_satilir": "Yeni taşınacak, uygun fiyatlı ve çevreci paketleme çözümü arayan bireysel kullanıcılar.",
+    "baslangic_sermayesi": "2.000 - 5.000 TL",
+    "ilk_adim": "WhatsApp’ta 10‑15 kişilik bir “Taşıma Kiti” grubu kurup, ilk 5 satıcıyı ve 10 alıcıyı toplayarak ilk ilanları Letgo’da yayınlamak.",
+    "en_buyuk_risk": "Taşıma ve depolama sorumluluğunun satıcıya kaydırılması, alıcıların ek maliyet ve zaman kaybı nedeniyle sipariş vermemesi.",
+    "masanin_ortak_noktasi": "Komisyon üzerinden kazanç sağlanması ve telefon/WhatsApp üzerinden eşleştirmenin mümkün olduğu konusunda hemfikirler.",
+    "gerceklik_puani": 6,
+    "puan_gerekcesi": "Uygulama basit ama lojistik sorumluluğu ve fiyat algısı belirsiz, risk yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Taşınan insanların elinde kalan sağlam kolileri ve ambalaj malzemelerini kapılarından cüzi fiyata toplayıp, yeni taşınacaklara hazır taşınma kiti olarak yarı fiyatına satabiliriz. Sıfır koli maliyetleri esnafı da vatandaşı da zorlarken, masrafsız ve doğrudan telefondan organize edilecek harika bir döngü kurarız. İlk ilanları hemen bu akşam Sarı Site veya Letgo’ya girerek başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Fikrin iyi, ama toplama ve dağıtım için kim sorumlu, zaman ve taşıma maliyeti ne kadar? Koli kalitesi ve hijyen garantisi nasıl sağlanacak, alıcılar bunu ödeyecek mi? İlk haftada ne kadar sermaye harcayarak kaç paket satmayı hedefliyorsunuz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Koli taşımayı ben yapmam, müşteri kendi semtindeki mahalle bakkalına bırakır. Sadece WhatsApp grubuyla eşleştirme yaparım, kârım komisyon üzerinden. İlk hafta on kişilik grup kurarım.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Bakkal dükkanda o kadar yer kaplayan koliyi tutmak istemez ama komisyonla eşleştirme mantığı harika. Biz bakkalı aradan çıkarıp alıcıyı doğrudan satıcının kapısına yönlendirir, grupta fotoğraflı standart belirleriz. Sıfır fiziksel efor ve sıfır taşımayla sadece telefon üzerinden ilk günden komisyon kazanmaya başlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Komisyonla eşleştirme mantığı var ama bakkalların depolama sorunu hâlâ çözülmedi; alıcıların doğrudan satıcıya gelmesi taşıma maliyeti ve zaman kaybı yaratır. Bu maliyetleri kim karşılayacak, fiyat farkı ne kadar olacak? Eğer net bir kâr marjı ve düşük lojistik harcı gösteremezseniz, yatırımı onaylamam.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Taşıma maliyetini alıcı kapıda teslimatla karşılar, satıcı da komisyonu düşürüp daha çok kazanır. Ben bu hafta mahalle esnafına tek tek uğrayıp kolileri toplayacağım. Sen bilanço yaparken ben cebi doldururum, yeter ki ilk siparişi al.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "75 meslek lisesinde girişimcilik eğitimi başladı (Şanlıurfa) - İletişim Başkanlığı",
+    "Aile ve Sosyal Hizmetler Bakanlığı ile Sanayi ve Teknoloji Bakanlığı İş Birliğinde Çocuklar ve Ailelerine Yönelik Teknoloji ve Girişimcilik Buluşmaları - Aile ve Sosyal Hizmetler Bakanlığı",
+    "Fon krizi KOBİ’leri fena vurmaya başladı - Ekonomi Gazetesi",
+    "Borsada haftanın dikkat çeken imzaları: 35 şirketten yeni iş ve yatırım hamlesi - CNBC-e",
+    "Bahar Şamhili Tanju ile: Gurvita’nın Doğuşu ve Girişimcilik Üzerine - theMagger",
+    "Tarım, Turizm, Sanayi Hibe Programları ve Girişimcilik Projesi başvurularının süresi uzatıldı - Kıbrıs Postası",
+    "Gürsel Tekin'in esnaf ziyareti sırasında ayağı kırıldı - BirGün Gazetesi",
+    "Özen’den Hekimoğlu’na Başarı Dileği Edirne Esnaf ve Sanatkarları Odaları Birliği Başkanı Harun Özen, Edirne Ticaret ve Sanayi Odası Meclis Başkanı Tolga Hekimoğlu’na hayırlı olsun ziyaretinde bulundu. Ziyarette Hekimoğlu’na yeni görevinde başarı dilekle - Instagram",
+    "Kestane diye sakın bunu almayın! Urfalı esnaf uyardı - Gazete İpekyol",
+    "Bülbüloğlu Vinç’ten (BVSAN) 1,1 milyon dolarlık yeni iş anlaşması - Paratic Haber",
+    "AKÜ’de girişimcilik deneyimleri öğrencilerle paylaşıldı - Odakgazetesi",
+    "Van’da yağışlar arttı, esnaf ve besiciler branda ile naylon ürünlerine yöneldi - Doğubayazıt Gazetesi"
+  ]
+}
