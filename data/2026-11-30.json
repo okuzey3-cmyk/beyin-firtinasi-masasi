@@ -1,0 +1,86 @@
+{
+  "id": "2026-11-30",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-11-30",
+  "olusturma": "2026-11-30T18:13+03:00",
+  "karar": {
+    "baslik": "Dikey Çekim Etkinlik Videoları",
+    "tek_cumle": "Telefon ve basit ekipmanla butik düğün ve nişanları hızlı reels videolarına dönüştürmek.",
+    "nasil_para_kazanir": "Müşteriden hizmet bedeli (ör. 3.000 TL) alınır, maliyetler düşük olduğu için kar elde edilir.",
+    "kime_satilir": "Bütçesi sınırlı, hızlı ve sosyal medyada paylaşılabilir video isteyen çiftler.",
+    "baslangic_sermayesi": "2.000 - 5.000 TL",
+    "ilk_adim": "Yerel bir butik düğün salonu ile anlaşma yapıp ilk iki müşteriyi telefon ve ışık setiyle çekerek referans videoları oluştur.",
+    "en_buyuk_risk": "Yoğunluk arttıkça kalite düşmesi ve müşteri şikayetleri.",
+    "masanin_ortak_noktasi": "Her üç taraf da düşük maliyetli, hızlı teslimat ve risk paylaşımının önemli olduğunu kabul etti.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Maliyet düşük ama ölçeklenebilirlik ve kalite riski yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Son dönemde çok tutan etkinlik içerik üreticiliği işini telefonumuzla yapalım diyorum. Düğün ve nişanlarda kameramanı haftalarca beklemek istemeyen çiftlere, tüm anları dikey formatta çekip ertesi sabah hazır reels videoları olarak teslim edeceğiz. Etkinlik başı hizmet bedeli alacağımız bu işe elimizdeki telefonla hemen bu hafta başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu iş modelinde, müşteriden alacağınız hizmet bedeli ne kadar ve rekabetçi fiyatlandırma nasıl olacak? Tek seferlik bir çekim için ekipman ve kurgu maliyetiniz ne kadar? Çekim sonrası hızlı teslimat garantisi için bir yedek planınız var mı, aksi takdirde müşteri şikayetleriyle nasıl başa çıkacaksınız?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Oğlum düğünde bir tek telefonunla çekim yapamazsın, ışık ve kalabalık işi bozar. İnsanlar bu işi ciddiye aldığı için ucuz fiyatla gitme, yoksa itibarın zarar görür.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısınız, o yüzden dev düğünler yerine ortamı sakin olan butik söz, nişan ve bekarlığa vedalarla başlarız. İki bin liraya telefona takılan küçük bir ışık ile yaka mikrofonu alıp teknik sorunu çözeriz. Hazır şablonlarla kurguyu gece bitirip etkinliği 3.000 liradan bağlar, hızla referans toplarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu fiyatlandırma, telefon ve basit ışıkla 3 000 TL kar hedefi gerçekçi mi? Tek seferlik çekimlerde ekipman, veri transferi ve acil kurgu için ne kadar zaman ve maliyet harcayacaksınız, yoğunlukta artınca kalite düşer mi? İlk hafta 5‑10 müşteri bulamazsanız sermaye tükenir; planınızda bir B planı yok.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Düğün salonlarının kapısına gidip kasiyerle anlaşırsan ilk müşterini bu hafta bulursun, komisyon sorunu da çözülür. B planın olarak aynı ekiple kurumsal firma yılbaşı partilerine de gir, böylece riski paylaşırsın.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "75 meslek lisesinde girişimcilik eğitimi başladı (Şanlıurfa) - İletişim Başkanlığı",
+    "GENÇLERİN GİRİŞİMCİLİK YOLCULUĞUNA IPARD DESTEĞİ! - Aile ve Sosyal Hizmetler Bakanlığı",
+    "TOGÜ ile Tokat Berberler, Kuaförler ve Güzellik Salonları Esnaf Odası Arasında İş Birliği Protokolü İmzalandı - togü haber",
+    "Borsada haftanın dikkat çeken imzaları: 35 şirketten yeni iş ve yatırım hamlesi - CNBC-e",
+    "Ev tipi 3D yazıcılar yaygınlaşıyor! Hobi, ek gelir ve girişimcilik aracı haline geldi - CNN Türk",
+    "Almanya perakende satışları ekimde e-ticaret desteğiyle toparlandı - Ekonomim",
+    "Kargonomi ve Banabikurye’den KOBİ’lere Hızlı Teslimat İş Birliği - Loji Port",
+    "Dinçer: Esnaf komisyon kıskacında - Mersin Hakimiyet Gazetesi",
+    "Alcatel Lucent Teletaş 17,8 milyon dolarlık yeni iş emri aldı - Paratic Haber",
+    "Alcatel Lucent Teletaş 17,8 milyon dolarlık yeni iş emri aldı - Foreks.com",
+    "Kestane diye sakın bunu almayın! Urfalı esnaf uyardı - Gazete İpekyol",
+    "Bozüyük'ten Türkiye'ye: KOBİ DOSTU Dijital Dünyaya Açıldı - Esgazete"
+  ]
+}
