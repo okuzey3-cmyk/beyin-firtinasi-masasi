@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-01",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-01",
+  "olusturma": "2026-12-01T01:45+03:00",
+  "karar": {
+    "baslik": "WhatsApp Esnaf Sipariş Kataloğu",
+    "tek_cumle": "Mahalle esnafına tek seferlik kurulum ve düşük aylık bakım ücretiyle WhatsApp üzerinden doğrudan sipariş alabilecekleri katalog ve harita profili sağlanması.",
+    "nasil_para_kazanir": "Kurulum ücreti ve aylık 500 TL menü yönetim bedelinden gelir elde edilir; ek satış artışıyla komisyon tasarrufu da dolaylı kazanç sağlar.",
+    "kime_satilir": "Komisyonlardan şikayetçi olan yerel kasap, manav, lokanta ve benzeri küçük ölçekli esnaflar.",
+    "baslangic_sermayesi": "4.000 - 7.000 TL",
+    "ilk_adim": "Mahalledeki bir çiğ köfteciye canlı demo göstererek ücretsiz deneme kurulumu yap ve ilk müşteriyi bağla.",
+    "en_buyuk_risk": "Esnafın aylık 500 TL bakım ücretini kâr marjı içinde karşılayamaması ve hizmete devam etmeyi reddetmesi.",
+    "masanin_ortak_noktasi": "Komisyonların yüksek olduğu ve esnafın telefonla manuel sipariş almanın zor olduğu konusunda hemfikirler.",
+    "gerceklik_puani": 6,
+    "puan_gerekcesi": "Uygulama teknik olarak mümkün, ancak fiyat duyarlılığı ve sürdürülebilir gelir modeli riskli.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Komisyonlardan bıkan mahalle kasabı, manavı ve lokantaları için telefondan doğrudan sipariş alabilecekleri WhatsApp İşletme kataloğu ile Harita profili kuralım [d2]. Esnafı sipariş uygulamalarının yüksek komisyonundan kurtaran bu hizmeti tek seferlik kurulum ücretiyle satarız [d2]. Vardiya çıkışı mahallemizdeki esnafa telefondan örnek katalog göstererek bu hafta hemen başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde kurulum ücreti ne kadar olacak, esnaf bu maliyeti karşılayabilir mi? Tek seferlik ödeme sonrası bakım, güncellemeler ve veri güvenliği nasıl sağlanacak? Rekabetçi platformların komisyonları zaten düşük, sizin katma değeriniz ne kadar belirgin?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Komisyon kıskacı gerçek, ama esnaf telefonla uğraşmaz, o an müşteriyle meşgul. Tek seferlik para yetmez, küçük aylık bakım için ikna etmezsin. İlk hafta kapı kapı dolaşıp örnek kataloğu göster, tepkiyi al.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın, o yüzden esnafı uğraştırmayıp haftalık fiyat ve ürün güncellemelerini vardiya çıkışında telefondan on dakikada biz yöneteceğiz. İlk kurulumu uygun tutup aylık beş yüz lira gibi cüzi bir menü yönetim bedeliyle esnafı bağlarız. Yarın mahalledeki çiğ köfteciye hazırladığım canlı demoyu gösterip ilk müşteriyi bağlıyorum.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu aylık 500 TL ücret, esnafın net kâr marjını ne kadar düşürür? Tek seferlik kurulum ve devam eden bakım arasında net maliyet farkını, beklenen ek satışları ve veri güvenliği riskini somut rakamlarla gösterin. Aksi takdirde, düşük komisyonlu büyük platformlarla rekabet edemezsiniz.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Rakamla uğraşma, esnafın aklı başında. Aylık beş yüz lira verirsen, kapıdan müşteri gelip para saydığında kazandığı kârın yarısını yersin. Bu işi yaparsan, kapıya gelenin hızlıca sipariş verip gideceğini göstermen lazım, değilse kimse ödemez.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "75 meslek lisesinde girişimcilik eğitimi başladı (Şanlıurfa) - İletişim Başkanlığı",
+    "GENÇLERİN GİRİŞİMCİLİK YOLCULUĞUNA IPARD DESTEĞİ! - Aile ve Sosyal Hizmetler Bakanlığı",
+    "Ev tipi 3D yazıcılar yaygınlaşıyor! Hobi, ek gelir ve girişimcilik aracı haline geldi - CNN Türk",
+    "Borsada haftanın dikkat çeken imzaları: 35 şirketten yeni iş ve yatırım hamlesi - CNBC-e",
+    "Almanya perakende satışları ekimde e-ticaret desteğiyle toparlandı - Ekonomim",
+    "Kargonomi ve Banabikurye’den KOBİ’lere Hızlı Teslimat İş Birliği - Loji Port",
+    "Dinçer: Esnaf komisyon kıskacında - Mersin Hakimiyet Gazetesi",
+    "GENÇUP Girişimcilik Zirvesi İçin Geri Sayım! - Branding Türkiye",
+    "Alcatel Lucent Teletaş 17,8 milyon dolarlık yeni iş emri aldı - Paratic Haber",
+    "Alcatel Lucent Teletaş 17,8 milyon dolarlık yeni iş emri aldı - Foreks.com",
+    "KOBİ’LERE AVRUPA’DA İŞ ORTAKLIĞI, YEŞİL DÖNÜŞÜMDE MİLYONLUK DESTEK - Yozgat Gazetesi",
+    "Çarşılarda hırsızlık kamerada: Esnaf şikayetçi olmadı - gdh dijital"
+  ]
+}

@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-01",
+      "tur": "fikir",
+      "tarih": "2026-12-01",
+      "olusturma": "2026-12-01T01:45+03:00",
+      "baslik": "WhatsApp Esnaf Sipariş Kataloğu",
+      "tek_cumle": "Mahalle esnafına tek seferlik kurulum ve düşük aylık bakım ücretiyle WhatsApp üzerinden doğrudan sipariş alabilecekleri katalog ve harita profili sağlanması.",
+      "gerceklik_puani": 6,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-11-30",
       "tur": "fikir",
       "tarih": "2026-11-30",
@@ -105,5 +115,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-11-30T18:13+03:00"
+  "guncelleme": "2026-12-01T01:45+03:00"
 }
