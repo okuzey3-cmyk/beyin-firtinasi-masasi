@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-02",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-02",
+  "olusturma": "2026-12-02T01:31+03:00",
+  "karar": {
+    "baslik": "Kuru Atıştırmalık Aboneliği",
+    "tek_cumle": "Küçük sanayi işletmeleri ve ofislere haftalık kuru meyve‑kuruyemiş sepeti aboneliği sunarak doğrudan kâr elde etmek.",
+    "nasil_para_kazanir": "Abonelik ücreti üzerinden sabit kâr marjı sağlanır; toplu alımla toptancı fiyatı düşük tutulur.",
+    "kime_satilir": "Sanayi atölyeleri, küçük ofisler ve çay ocağı gibi çalışanların ara öğün ihtiyacı olan işletmeler.",
+    "baslangic_sermayesi": "3.000 - 7.000 TL",
+    "ilk_adim": "On atölyeden peşin sipariş alıp 5 bin TL sermayeyle paketleme ve ilk teslimatı bu hafta gerçekleştir.",
+    "en_buyuk_risk": "Fire ve iade maliyetlerinin kâr marjını aşması.",
+    "masanin_ortak_noktasi": "Taze ürün yerine kuru meyve‑kuruyemişe odaklanmanın riskleri azaltacağı konusunda ortak görüş var.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Pazar talebi var ancak lojistik ve fiyat rekabeti belirsiz.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Küçük sanayi işletmeleri ve ofislere yönelik haftalık taze meyve ve kuruyemiş ara öğün sepeti aboneliği kuralım. Toptancı halinden uygun fiyata aldığımız ürünleri porsiyonlayıp haftanın başında iş yerlerine topluca bırakacağız. Telefonla sipariş toplayıp peşin ödemeli haftalık abonelikle sepet başına doğrudan net kâr sağlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde taze ürün lojistiği ve kalite kontrol maliyetleri nasıl karşılanacak? Abonelik fiyatını ne kadar tutacaksınız ve rakip market zincirlerinin aynı hizmeti daha ucuza sunma riski var mı? İlk hafta deneme teslimatı için ne kadar sermaye ayıracaksınız?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Ağabey market zinciri mi oluyor? Bizim kardeş esnafın çay ocağındaki tezgahı, senin sevkiyatından pahalı. Bir de taze meyve bozulur, iade masrafı seni boğar. Başlangıçta raf ömrü uzun, bozulmayan kuruyemiş ve kuru yemişle işe gir.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın esnaf abi, taze meyvenin firesiyle hiç uğraşmayalım; doğrudan kuru meyve ve kuruyemişe dönüyoruz. Toptandan kilo işi alıp kilitli paketlerde beş günlük vardiya atıştırmalığı olarak hazırlayacağız. İlk etapta sanayideki on atölyeden peşin sipariş alarak sadece beş bin lira sermayeyle bu pazartesi hemen teslimata başlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Abonelik fiyatını ve kâr marjını net göster, aksi takdirde 5 bin TL sermayeyle 10 atölye için taşıma, paketleme ve fire riskini karşılamak zor olur; iade masrafları %10’u aşarsa kâr eriyebilir. Rakip market zincirlerinin aynı paketleri daha ucuz sunma ihtimalini nasıl engelleyeceksiniz? İlk hafta deneme için en az 2 bin TL lik pazarlama ve teslimat bütçesi ayırın, aksi takdirde ölçeklenebilirlik şüpheli.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Market zinciriyle fiyat savaşı açma, onlar seni ezer. Sen sanayi sitesindeki tezgah başına gidip, kaçakçılıkla uğraşmayanların işini kolaylaştır. Kilitli paket değil, tepsilik kuru yemiş koy, atölye sahibi seninle çalışsın.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "TİCARET BAKANLIĞI, ENDONEZYA İÇİN E-TİCARET REHBERİ YAYIMLADI - T.C. Ticaret Bakanlığı",
+    "ASBÜ Araştırma ve Sosyal Girişimcilik Ekosistem Modeli Ülkemizde Tanıtılıyor! - Ankara Sosyal Bilimler Üniversitesi",
+    "75 meslek lisesinde girişimcilik eğitimi başladı (Şanlıurfa) - İletişim Başkanlığı",
+    "Aile ve Sosyal Hizmetler Bakanlığı ile Sanayi ve Teknoloji Bakanlığı İş Birliğinde Çocuklar ve Ailelerine Yönelik Teknoloji ve Girişimcilik Buluşmaları - Aile ve Sosyal Hizmetler Bakanlığı",
+    "Fon krizi KOBİ’leri fena vurmaya başladı - Ekonomi Gazetesi",
+    "TOGÜ ile Tokat Berberler, Kuaförler ve Güzellik Salonları Esnaf Odası Arasında İş Birliği Protokolü İmzalandı - togü haber",
+    "Sistem Global Agentic Organizations Summit 2026'da \"KOBİ'lerde AI\" paneli düzenledi - Anadolu Ajansı",
+    "Borsada haftanın dikkat çeken imzaları: 35 şirketten yeni iş ve yatırım hamlesi - CNBC-e",
+    "Keşan Esnaf Odalarına Yeni Hizmet Alanı Keşan Keşan Belediye Meclisi kararıyla, Çok Amaçlı Pazaryeri Kompleksi’nde bulunan taşınmaz, Keşan esnaf odalarının kullanımına sunulmak üzere Edirne Esnaf ve Sanatkârlar Odaları Birliği’ne (EDESOB) tahsis e - Instagram",
+    "TESK Genel Başkanı Yiğiner: Esnaf ödenebilir bir yapılandırma bekliyor - YENİ ASYA",
+    "Dinçer’den e-ticaret komisyonlarına üst sınır çağrısı - Mersin Haberci Gazetesi",
+    "Bakan Kacır, Vali Gül ve Başkan Turan'ın Katılımıyla Fatih'in Teknoloji ve Girişimcilik Merkezi Bilişim Vadisi Şeker Han Hizmete Açıldı - T.C. Fatih Belediyesi"
+  ]
+}
