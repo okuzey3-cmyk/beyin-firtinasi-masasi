@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-03",
+      "tur": "fikir",
+      "tarih": "2026-12-03",
+      "olusturma": "2026-12-03T06:41+03:00",
+      "baslik": "Esnaf Odaklı Kapı Fitili Hizmeti",
+      "tek_cumle": "Küçük esnaf dükkanlarına hızlı ve ucuz pencere fitili değişimi ve kış ayarı yaparak nakit gelir elde etmek.",
+      "gerceklik_puani": 5,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-02",
       "tur": "fikir",
       "tarih": "2026-12-02",
@@ -125,5 +135,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-02T01:31+03:00"
+  "guncelleme": "2026-12-03T06:41+03:00"
 }

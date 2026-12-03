@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-03",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-03",
+  "olusturma": "2026-12-03T06:41+03:00",
+  "karar": {
+    "baslik": "Esnaf Odaklı Kapı Fitili Hizmeti",
+    "tek_cumle": "Küçük esnaf dükkanlarına hızlı ve ucuz pencere fitili değişimi ve kış ayarı yaparak nakit gelir elde etmek.",
+    "nasil_para_kazanir": "Müşteriden doğrudan nakit ödeme alarak, düşük işçilik maliyetleriyle %30‑40 net kâr sağlanır.",
+    "kime_satilir": "Mahalle berberleri, terziler ve benzeri küçük dükkan sahipleri.",
+    "baslangic_sermayesi": "15.000 - 25.000 TL",
+    "ilk_adim": "Mahalledeki en popüler 2‑3 dükkânı ziyaret edip ücretsiz demo hizmeti sunarak referans ve ilk sipariş alın.",
+    "en_buyuk_risk": "Bina yöneticileri ve resmi kurumların izin gereksinimleriyle karşılaşma ihtimali.",
+    "masanin_ortak_noktas": "Bürokrasiden kaçınarak doğrudan esnafla çalışmanın daha pratik ve hızlı olduğu konusunda hemfikirler.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Düşük sermaye ve hızlı nakit akışı mümkün ama yasal izin ve ölçeklenebilirlik sınırlı.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Kış geldi ve herkes pencereden sızan soğuktan, yüksek faturalardan şikayetçi; bence doğrudan evlere PVC pencere fitil değişimi ve kış ayarı hizmeti sunmalıyız. Vardiya dışı saatlerde basit bir alyanla ve toptan fitille daire başına servis verip nakit kazanırız. Bu hafta apartman gruplarına duyuru geçerek ilk müşterileri hemen bulabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde işçilik maliyeti ve yasal izinler nasıl karşılanacak, özellikle bina yönetimlerinden onay almanız zor olmaz mı? Müşteri başına net kazanç ne kadar ve başlangıç sermayesi 25 000 TL içinde kalacak mı? Rekabetçi fiyatlarla aynı hizmeti sunan yerel tesisatçılar var; onları geçmek için ne avantajınız var?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi, o fitil işinde bina yöneticisiyle muhatap olmak başlı başına bir dertsin, vardiya sonrası yorgunlukla o kapıları aşamazsın. Bırak apartmanları, direk muhtarlıklara git, okul ve kamu binalarındaki basıntırak sıkışması sorunu için anlaşma yap. Onlar para vermez ama iş akışını sen kurarsın, sonra sivil evlere de o güvenle satış yaparsın.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Kamu binalarının bürokrasisi bizi çok oyalar abi, ama esnaf odaklı gitmek harika fikir. Isınamayan ve kapısı sürekli açılan mahalle berberine, terzisine yirmi dakikalık kapı fitili ve ayarı teklif ederiz. Esnafın işini hemen çözersek, dükkandaki müşteriler zaten kendi evleri için sıraya girer.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu hafta bir muhtarlıkla anlaşma sağlamak mümkün mü, resmi bir sözleşme ve ödeme garantisi nasıl temin edeceksiniz? İşçilik ve malzeme maliyetini 25 000 TL içinde tutup, birim başına net kârı %30‑40 seviyesine çıkarabilecek bir fiyatlandırma modeli var mı? Rekabeti düşük tutmak için sadece esnaf odaklı kalmak, uzun vadede ölçeklenebilir bir iş modeli sunar mı?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi, ilk müşteri esnafın kendi dükkânıdır; berberin önündeki kuyruk senin vitrinin olur. Faturalı iş yapmazsın, nakit alırsın, vergi dairesiyle boğuşmazsın. Sadece dükkânı tamir et, gerisini gelip görsünler.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Erdoğan açıkladı: KOBİ ve çiftçilere kredi, esnafa yapılandırma - Ekonomi Gazetesi",
+    "Esnaf ve KOBİ'lere yeni finansman desteği! 100 milyar liralık paket hazırlığı - CNN Türk",
+    "TİCARET BAKANLIĞI, ENDONEZYA İÇİN E-TİCARET REHBERİ YAYIMLADI - T.C. Ticaret Bakanlığı",
+    "Erdoğan: KOBİ'lerimiz için yeni paket hazırlıyoruz - Bloomberght",
+    "Kadına Yönelik Şiddetle Mücadele Kapsamında Esnaf ve Belediye İşletmelerinde Farkındalık Çalışması Gerçekleştirildi - Aile ve Sosyal Hizmetler Bakanlığı",
+    "TOGÜ ile Tokat Berberler, Kuaförler ve Güzellik Salonları Esnaf Odası Arasında İş Birliği Protokolü İmzalandı - togü haber",
+    "Ankara Haberleri - Ayrancı’nın esnaf hafızası - Yerel Haberler - Hürriyet",
+    "Cumhurbaşkanı Erdoğan: \"KOBİ'lerimiz için yeni bir paket daha hazırlayacağız\" - Gazete Oksijen",
+    "Cumhurbaşkanı Erdoğan duyurdu: KOBİ'ler için yeni kredi paketi geliyor - Foreks.com",
+    "Keşan Esnaf Odalarına Yeni Hizmet Alanı Keşan Keşan Belediye Meclisi kararıyla, Çok Amaçlı Pazaryeri Kompleksi’nde bulunan taşınmaz, Keşan esnaf odalarının kullanımına sunulmak üzere Edirne Esnaf ve Sanatkârlar Odaları Birliği’ne (EDESOB) tahsis e - Instagram",
+    "Kavak’ta Bağımlılıkla Mücadele İçin Esnaf Ziyaretleri Gerçekleştirildi - Aile ve Sosyal Hizmetler Bakanlığı",
+    "'KOBİ’lere teknolojiyle birlikte uygulama yetkinliği de kazandırılmalı' - Ekonomi Gazetesi"
+  ]
+}
