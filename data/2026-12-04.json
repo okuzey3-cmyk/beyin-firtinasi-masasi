@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-04",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-04",
+  "olusturma": "2026-12-04T08:07+03:00",
+  "karar": {
+    "baslik": "Mahalle Özel Ders Eşleştirme",
+    "tek_cumle": "Üniversite öğrencisi eğitmenleri, LGS ve YKS velileriyle WhatsApp üzerinden eşleştirip ilk deneme dersini ücretsiz sunarak komisyon kazanmak.",
+    "nasil_para_kazanir": "İlk ücretsiz deneme sonrası saatlik 400 TL ücretinden %25 komisyon (100 TL) alınır.",
+    "kime_satilir": "LGS ve YKS sınavına hazırlanan öğrencilerin velileri, yerel üniversite öğrencisi eğitmenler.",
+    "baslangic_sermayesi": "1.000 - 3.000 TL",
+    "ilk_adim": "Mahalle Facebook ve WhatsApp gruplarına ücretsiz deneme dersi ilanı verip ilk üç eşleşmeyi telefonla ayarlamak.",
+    "en_buyuk_risk": "Velilerin ücretsiz deneme sonrası ödeme yapmaması ve büyük platformlarla rekabet.",
+    "masanin_ortak_noktasi": "Ücretsiz deneme dersiyle güven kazanmanın kritik olduğuna herkes aynı fikirde.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Sıfır sermaye ve yerel odak avantajı var ama ödeme riski ve rekabet yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Üniversite öğrencisi eğitmenlerle mahallemizdeki LGS ve YKS velilerini WhatsApp üzerinden buluşturan yerel bir özel ders eşleştirme ağı kuralım. Telefondan veli talebini alıp uygun üniversiteliyi yönlendirir, ayarlanan ilk ders başına sabit komisyon alırız. Sıfır sermayeyle bu hafta yerel gruplara ilan vererek hemen başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde kim ödeyecek, komisyon oranı ne kadar ve ne kadar ders bekliyor? Rekabetçi platformlar var, farklı bir değer önerisi var mı? İlk haftada kaç veliye ulaşmayı hedefliyorsunuz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Arkadaşım, veli parasını peşin vermez, sonucu görür. Komisyonla uğraşma, veliye \"ilk ders bedava\"dır deyip güven kazan. Sonra saatlik fiyatı sen belirle, öğrenciyle fahiş değil, makul böl.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Esnaf haklı, ilk yirmi dakikalık ücretsiz deneme dersi güven sorununu anında çözer. Veliden saatlik 400 lira alıp üniversiteli gence 300 lira aktarırız, aradaki 100 lira bizim koordinasyon payımız olur. Bu hafta mahalle Facebook gruplarına deneme dersi ilanı atıp ilk üç eşleştirmeyi telefondan hemen yaparız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Komisyon %25 gibi yüksek bir dilim sürdürülebilir mi, özellikle de ücretsiz deneme sonrası veli ödeme yapmazsa? İlk hafta üç eşleşme hedefi gerçekçi, ama platformda hâlihazırda var olan büyük sitelerle rekabet nasıl sağlanacak? Yatırımcının riski düşük tutması için öncelikle bir pilotta ödeme garantili bir model geliştirilip, geri dönüşüm oranları kanıtlanmalı.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Büyük sitelerle rekabet etme, onlar genel, sen mahalle bil. İlk veliye kapı kapı gidip yüz yüze güven ver, parayı elden alır, öğrenciye sen ilet. Sokakta verilen söz, internetten daha sağlam.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Esnaf ve KOBİ'lere yeni finansman desteği! 100 milyar liralık paket hazırlığı - CNN Türk",
+    "Erdoğan açıkladı: KOBİ ve çiftçilere kredi, esnafa yapılandırma - Ekonomi Gazetesi",
+    "Erdoğan’dan önemli açıklamalar... KOBİ, esnaf ve çiftçiye destek paketleri - Hürriyet",
+    "Karabük Üniversitesinde “Yapay Zekâ Çağında Yeni Nesil Girişimcilik” - Karabük Üniversitesi Medya",
+    "KORUYUCU AİLE HİZMETİ İÇİN ESNAF ZİYARETLERİ - Aile ve Sosyal Hizmetler Bakanlığı",
+    "Erdoğan: KOBİ'lerimiz için yeni paket hazırlıyoruz - Bloomberght",
+    "Yeni Nesil Girişimcilik Zirvesi - Para Dergi",
+    "YENİ Parti Trabzon İl Başkanı Bak: Esnaf kirasını, faturasını ödeyemez hale geldi - Anka Haber",
+    "Girişimcilik dünyası Bakü’de buluştu - Habertürk",
+    "Global-e, Black Friday döneminde e-ticaret satışlarında %33’lük artış kaydetti - FashionNetwork France",
+    "Emlak Konut GYO'dan iki yeni iş birliği: Katılımevim ve üç kamu GYO'su ile proje geliştirecek - Foreks.com",
+    "Cumhurbaşkanı Erdoğan duyurdu: KOBİ'ler için yeni kredi paketi yolda - CNBC-e"
+  ]
+}
