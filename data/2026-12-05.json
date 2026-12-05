@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-05",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-05",
+  "olusturma": "2026-12-05T16:12+03:00",
+  "karar": {
+    "baslik": "Mahalle Evcil Hayvan Bakım Hizmeti",
+    "tek_cumle": "Mahalle içinde yürüyerek kedi ve köpek bakımı, mama ve temizlik hizmeti sunarak pansiyon stresini azaltmak.",
+    "nasil_para_kazanir": "Ziyaret başı sabit ücret alınır, ekstra video raporu ve ekstra hizmetlerle gelir artırılır.",
+    "kime_satilir": "Seyahate çıkan, pansiyon masraflarından ve stresinden kaçınmak isteyen kedi ve köpek sahipleri.",
+    "baslangic_sermayesi": "0 - 2.000 TL",
+    "ilk_adim": "Mahalle WhatsApp ve Facebook gruplarında hizmet tanıtımı yapıp ilk 5 müşteriyi ücretsiz deneme ile kazanmak.",
+    "en_buyuk_risk": "Müşteri talebinin düşük olması ve ulaşım maliyetlerinin beklenenden yüksek çıkması.",
+    "masanin_ortak_noktasi": "Hizmetin fiyatlandırması ve maliyet hesabının net olmaması.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Talep ve maliyet belirsiz, ancak düşük sermaye ile deneme mümkün.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Seyahate çıkan kedi sahipleri için pansiyon yerine eve gidip mama, kum temizliği ve video raporu sunan mahalle odaklı bakım hizmeti kuralım. Müşterimiz pansiyon stresinden ve masrafından çekinen hayvan sahipleri, gelirimiz ise ziyaret başı sabit ücret olacak. Sıfır sermayeyle bu hafta mahalle gruplarına tanıtım yaparak hemen başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Fikrin maliyeti nerede? Tek başına 20 TL’lik bir ziyaretle kâr sağlanabilir mi, yoksa ulaşım ve ekipmanla maliyet 50 TL’ye çıkacak? Rakip kim: aynı bölgede çalışan veteriner asistanları ya da hayvan otelleri? Şimdi başlamanın aciliyeti, pandemi sonrası seyahat kısıtlaması azalması mı, yoksa başka bir pazar boşluğu mı?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi o meslektaşı aramış, günlük yirmi TL yetmez valla. Ulaşım, mazot derken para cebinden yakıyor. Ben olsam kedi değil, köpek diyor, çünkü alan dar ve müşteri sabit.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın abi ama 20 liraya kimse gitmez zaten, pansiyonların 400 lira olduğu yerde ziyaret başı 150-200 lira alırız. Üstelik arabayla değil, sadece yürüyüş mesafemizdeki kendi sitemize ve komşu binalara bakarız, mazot masrafı sıfır olur. Köpek günde üç kez dışarı ister, vardiyalıya uymaz ama kediye tek ziyaretle iş biter.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Maliyet hesabı net değil; ziyaret başına 150 TL alırsanız, 1‑2 saatlik yol ve temizlik süresiyle saatlik kâr 75‑100 TL olur, ama talep hacmi düşükse sabit gelir sağlanamaz. Bölgedeki evcil hayvan bakıcıları ve mini oteller zaten var; fiyat farkı sadece konfor ve güvenle açıklanmalı. Şu an ölçeklenebilir bir talep göremiyorum, bu yüzden yatırımımı vermiyorum.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi o 150 lira masrafı çıkarınca kalmıyor. Sadece o siteye değil, altı siteyi bir arada yürüyerek topla demin. Günde üç kedi bakarsan asgari ücreti görürsün.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Esnaf ve KOBİ'lere yeni finansman desteği! 100 milyar liralık paket hazırlığı - CNN Türk",
+    "Karabük Üniversitesinde “Yapay Zekâ Çağında Yeni Nesil Girişimcilik” - Karabük Üniversitesi Medya",
+    "Sayın Valimiz Mehmet Yıldız, Burdur’da Göreve Başlamasının Günün Son Ziyaretinde Esnaf ve Vatandaşlarımızla Bir Araya Geldi - Aile ve Sosyal Hizmetler Bakanlığı",
+    "Almanya’da sahte 50 euroluk alarmı! Esnaf ve vatandaşlar dikkat - Hürriyet",
+    "Erdoğan: KOBİ'lerimiz için yeni paket hazırlıyoruz - Bloomberght",
+    "YENİ Parti Trabzon İl Başkanı Bak: Esnaf kirasını, faturasını ödeyemez hale geldi - Anka Haber",
+    "Erdoğan'dan KOBİ'ler hakkında açıklama! - gdh dijital",
+    "ANSİAD girişimcilik ödüllerinin sahipleri belli oldu - Ekonomi Gazetesi",
+    "MERSİN’DE 10 AYDA 2 BİN 279 ESNAF KEPENK KAPATTI! - Mersin Haberci Gazetesi",
+    "Üreticiyle e-ticaret girişimcisini ‘tek çatıda’ buluşturuyor - İstanbul Ticaret Gazetesi",
+    "Esnaf odasına ziyaret - Görünüm Gazetesi",
+    "Esnaf Odası'nda Yalçın Ata dikişi tutmadı: Yönetimine kızdı, seçim kararı aldı! - Gündeme Bakış"
+  ]
+}
