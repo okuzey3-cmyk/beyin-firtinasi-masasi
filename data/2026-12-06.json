@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-06",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-06",
+  "olusturma": "2026-12-06T16:15+03:00",
+  "karar": {
+    "baslik": "Yaşlılar İçin Banyo Güvenlik Montajı",
+    "tek_cumle": "Evde yaşayan yaşlılar için kaymayı önleyici tutunma barı ve kaydırmaz aparatların hızlı montajı ve periyodik bakım hizmeti.",
+    "nasil_para_kazanir": "İlk kurulum üzerinden tek seferlik ücret ve 6 aylık periyodik kontrol aboneliğiyle tekrar gelir elde edilir.",
+    "kime_satilir": "Küçük apartman ve site sakinleri, yaşlı ebeveynlerine bakmak zorunda olan orta yaşlı aileler.",
+    "baslangic_sermayesi": "2.000 - 5.000 TL",
+    "ilk_adim": "Mahalle sitesindeki iki komşuya ücretsiz deneme montajı yapıp referans videosu çekmek ve sosyal medya üzerinden tanıtım başlatmak.",
+    "en_buyuk_risk": "Belediye ve devlet destekli güvenlik programlarıyla çakışma ya da yasal izin eksikliği.",
+    "masanin_ortak_noktasi": "Güven kazanıldığında periyodik bakım ve kontrol hizmetiyle tekrarlı gelir elde edilmesi.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Müşteri talebi var ama yasal izin ve ölçeklenebilirlik sorunları yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Aklımdaki fikir, çalışan ailelerin yaşlıları için banyo ve antrelere düşme önleyici tutunma barı ile kaydırmaz aparat montajı hizmeti. Toptandan ucuza aldığımız güvenlik kitlerini mesai çıkışlarında evlere takarak paket başı montaj kârı kazanırız. Bu hafta mahalle sitelerinin gruplarına tanıtım atıp ilk randevuları hemen toplayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu iş modelinde toplam kurulum maliyeti ve servis süresi ne kadar? Tek seferlik ödeme mi, yoksa bakım/garanti gibi tekrarlı gelir planı var mı? Rakip firmalar var mı, özellikle belediye destekli sosyal hizmetlerle nasıl rekabet edeceksiniz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Banyo tadilatı yapan zanaatkârlarla arandaki fark bu işte. Kâr tek seferlik kalmasın, altı ayda bir kontrol için tekrar randevu al. Rakip bakanlık değil, evde kimseyi güvendiğin adamı bırakmayan aileler.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Aynen öyle, güveni kazanınca altı aylık ev güvenlik kontrolü aboneliğiyle vida sıkma ve silikon yenilemesi satarız. Klasik ustalar gibi günlerce oyalamayıp tek odada bir saatte temiz montaj yapmak bizi ayrıştırır. Bu hafta apartmandaki iki komşumuza maliyetine montaj yapıp referans videosu çekerek süreci hemen başlatabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde başlangıç sermayesi ne kadar? Tek seferlik montaj gelirinin % kaçını tekrarlı bakım aboneliğiyle elde etmeyi planlıyorsunuz? Belediyenin ev güvenliği projeleriyle çakışma riski ve olası yasal izin süreçleri nasıl çözülecek?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Belediyeyle çakışma yok zira onlar sadece danışmanlık yapar, montajı sen yaparsın. Sermaye iki bin lira malzeme çantası, asıl maliyetin vakittir. Bu işte gerçek kâr, aileye \"güven\" satarak gelen tekrarlı bakımda gizli.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Esnaf ve KOBİ'lere yeni finansman desteği! 100 milyar liralık paket hazırlığı - CNN Türk",
+    "Erdoğan açıkladı: KOBİ ve çiftçilere kredi, esnafa yapılandırma - Ekonomi Gazetesi",
+    "Karabük Üniversitesinde “Yapay Zekâ Çağında Yeni Nesil Girişimcilik” - Karabük Üniversitesi Medya",
+    "Başkan Rasim Arı, “Nevşehir Savunma Sanayi Yatırım Ve Girişimcilik Buluşması”Na Katıldı - Nevşehir Belediyesi",
+    "KOBİ finansmanında vadeli alacaklar öne çıkacak - Fintechtime",
+    "Erdoğan: KOBİ'lerimiz için yeni paket hazırlıyoruz - Bloomberght",
+    "Almanya’da sahte 50 euroluk alarmı! Esnaf ve vatandaşlar dikkat - Hürriyet",
+    "KOSGEB Girişimcilik ve İş Geliştirme Projeleri Değerlendirildi - haberci18.com",
+    "Samsunlu esnaf isyan etti! \"AK Parti'ye sığındık\" - Samsun Gazetesi",
+    "Üreticiyle e-ticaret girişimcisini ‘tek çatıda’ buluşturuyor - İstanbul Ticaret Gazetesi",
+    "Sakarya Üniversitesi - Sakarya Üniversitesi",
+    "MARMARİS’TE ESNAF ODASI AİDATLARINI BONUS PUANLA ÖDEME DÖNEMİ BAŞLADI! - Haber Portalı,Gündem Gazetesi,Marmaris Sondakika,Marmaris Haber,Marmaris Manşet,Acar Ünlü,Temel Irmak,Marmaris Güncel"
+  ]
+}
