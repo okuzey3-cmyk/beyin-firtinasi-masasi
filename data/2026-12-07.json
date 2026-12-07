@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-07",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-07",
+  "olusturma": "2026-12-07T18:02+03:00",
+  "karar": {
+    "baslik": "Usta Google İşletme Profili Hizmeti",
+    "tek_cumle": "Mahalledeki elektrikçi, tesisatçı ve tamircilerin Google İşletme Profillerini kurup aylık bakımını sağlayarak görünürlüklerini artırmak.",
+    "nasil_para_kazanir": "Kurulum için sabit 500 TL ve aylık yönetim ücreti 300 TL alınır.",
+    "kime_satilir": "İnternet kullanımı sınırlı, dijital varlığı olmayan yerel tamir ustalarına.",
+    "baslangic_sermayesi": "5.000 - 12.000 TL",
+    "ilk_adim": "İlk 10 ustayı belirleyip ücretsiz deneme kurulumu yaparak referans fotoğraf ve içerik toplamak.",
+    "en_buyuk_risk": "Ustaların hizmete ödeme yapma isteksizliği ve düşük aylık gelir karşılığı yüksek operasyon maliyeti.",
+    "masanin_ortak_noktasi": "Ustaların dijital görünürlük eksikliği ve bu eksikliği gidermek için bir çözüm sunulması gerektiği ortak görüşü.",
+    "gerceklik_puani": 7,
+    "puan_gerekcesi": "Pazar ihtiyacı var ama maliyet ve talep belirsizliği yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Mahalledeki elektrikçi, tesisatçı ve tamircilerin çoğu Google Haritalar'da ya hiç yok ya da saatleri, telefonları yanlış. Telefondan bu ustaların Google İşletme Profillerini kurup haftalık fotoğraf ve bilgi güncellemelerini yöneten yerel bir görünürlük hizmeti başlatalım. Profil başına tek seferlik kurulum ve cüzi bir aylık takip ücretiyle düzenli gelir sağlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kurulum ücreti ve aylık takip bedeli ne kadar, kâr marjı nasıl? Ustaların zaten sınırlı internet kullanımı var, bu hizmete ne kadar zaman ayırırlar? Rekabetçi bir platform var mı, benzer hizmeti kimler sunuyor, farklılaşma nasıl sağlanacak?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi, ustalar parayı cebine koyunca gözünü diker, pazarlık pahalıya mal olur. Sen onlara \"müşteri artışı\" değil, \"rahatsızlık giderme\" satarsın. Ücreti kapora gibi tut, yoksa rasyon yatmaz.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın, ustayı masrafa sokmak yerine yükünü alacağız. Kurulum için baştan sembolik 500 lira alıp dükkanına tek seferde giderek fotoğrafları çekeriz, sonrasında gelen aramaları gösterip aylık 300 liraya bağlarız. Usta internetle hiç uğraşmaz, vardiya çıkışında telefondan 10 dakikada işi çözeriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Gemini, 500 TL kurulum ve 300 TL aylık takip rakamları çok düşük; bir ayda sadece bir ustadan 300 TL alırsanız, seyahat, fotoğraf, veri girişi ve destek maliyetlerini karşılamak zor. Ustaların internet alışkanlığı gerçekten bu kadar düşük mü, yoksa sadece farkındalık eksikliği mi? Rekabet analiziniz eksik; benzer hizmeti sunan yerel ajanslar ve Google’ın ücretsiz “Business Profile” rehberliği var, siz nasıl farklılaşacaksınız? Bu sorular yanıtlanmazsa yatırım riskli.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi, 300 lira o ustaya yaktığın mazot ve saate bile yetmez. Bu işi dükkana giderek değil, WhatsApp gruplarında toplu mesajla yap. Sana gelen aramayı sesli not olarak kendi telefonuna ilet, usta sadece dinlesin.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Esnaf ve KOBİ'lere yeni finansman desteği! 100 milyar liralık paket hazırlığı - CNN Türk",
+    "Karabük Üniversitesinde “Yapay Zekâ Çağında Yeni Nesil Girişimcilik” - Karabük Üniversitesi Medya",
+    "Tam Finans’a Avrupa’nın En İyi KOBİ Finansman Sağlayıcısı Ödülü - Fintechtime",
+    "Almanya’da sahte 50 euroluk alarmı! Esnaf ve vatandaşlar dikkat - Hürriyet",
+    "DAÜ, Küresel Girişimcilik Haftası’na ev sahipliği yaptı - Kıbrıs Postası",
+    "‘Kayıtlı esnaf korunmalı’ - Akdenizmanset",
+    "Malatya'da esnaf lokantasında patlama: Yaralılar var! - Cumhuriyet",
+    "Şanlıurfa'da trafo yine yandı: Esnaf çözüm bekliyor - Ajans Urfa",
+    "Vali Yavuz’dan esnaf ve vatandaş ziyaretleri - Egemen Gzt",
+    "Sakarya'da çiğ köfteci kavgasında yeni gelişme! 68 yaşındaki esnaf tutuklandı - Sözcü Gazetesi",
+    "Şimşek'ten 2027 açıklaması: Emekliler, gençler ve KOBİ'ler öncelikli olacak - Borsa Gundem",
+    "Aydın Berberler Kuaförler ve Güzellik Salonları Esnaf ve Sanatkarlar Odası, Aydınspor’a destek olmak amacıyla “Bir Tıraş Aydınspor’a” kampanyasını başlattı. Aydın Berberler, Kuaförler ve Güzellik Salonları Odası Başkanı Serhan Avşar, Aydınspor’a destek ol - Instagram"
+  ]
+}
