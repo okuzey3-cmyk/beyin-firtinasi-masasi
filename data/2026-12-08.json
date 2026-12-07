@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-08",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-08",
+  "olusturma": "2026-12-08T02:04+03:00",
+  "karar": {
+    "baslik": "Beton Ahşap Kafeler İçin Menü ve Numaralık",
+    "tek_cumle": "Kafeler için logolu ahşap‑beton karışımlı menü ve numaralıkları, peşinatlı ön siparişle üretmek.",
+    "nasil_para_kazanir": "Ürün başına kâr marjı ve peşinat üzerinden nakit akışı sağlanır, toptan satışla ölçeklenebilir.",
+    "kime_satilir": "Şehir merkezindeki boutique kafeler ve turistik bölge esnafı.",
+    "baslangik_sermayesi": "3.000 - 6.000 TL",
+    "ilk_adim": "İlk hafta üç potansiyel kafe ile görüşerek iki numune üretip ön sipariş alın.",
+    "en_buyuk_risk": "Talebin yetersiz olması ve peşinatın geri ödenmemesi.",
+    "masanin_ortak_noktasi": "Ürün için peşinat almanın ve küçük ölçekli ön siparişle başlamanın önemi.",
+    "gerceklik_puani": 4,
+    "puan_gerekcesi": "Pazar talebi belirsiz, rekabet ve yasal engeller yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Evde silikon kalıplarla şık beton masa numaralığı ve menülük üretip çevredeki yeni nesil kafelere satabiliriz. Vardiya çıkışında yarım saatlik harç dökümüyle haftalık onlarca siparişi tek başına hazırlamak mümkün. Beş bin liralık kalıp ve çimento sermayesiyle başlayıp ürünleri kafelere toptan satarak kâr ederiz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu iş modelinde hammadde ve kalıp maliyeti düşük olsa da, kafelerdeki beton ürünlere talep gerçekten sürdürülebilir mi, rekabet ve fiyat duyarlılığı nasıl? Üretim süresi ve taşıma riskleriyle birlikte, haftada kaç sipariş almanız gerektiği net değil; kâra ulaşmak için ne kadar siparişe ihtiyacınız var? Ayrıca, yerel yönetmelikler ve güvenlik standartları bu tür ürünlerin satışı için ek onay gerektirebilir; bu süreci nasıl yöneteceksiniz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Oğlum kafeler beton numaralık almaz, estetik arayışta. Sen bu işi turizm bölgesindeki deri cüzdan atölyelerine satarak çözersin, orada talep var. İlk hafta pazar yerindeki üç esnafa kalıp göster, müşteri bulursan gerisi gelir.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın abi, tek başına beton soğuk kalabilir; biz de ahşap detay ekleyip işletmenin logosuna özel tasarım yaparız. Stok yapmadan, elimizde iki kaliteli numuneyle civardaki popüler mekanlara gidip doğrudan ön sipariş toplarız. Peşinatı alınca vardiya çıkışında üretip riske girmeden teslim ederiz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Talep gerçekten var mı? Kafeler logolu ahşap‑beton karışımına ne kadar ekstra ödeme yapar, fiyat farkı ne kadar? Üretim ve teslim süresi gecikirse peşinat geri ödemesiyle itibar kaybı riski nasıl karşılanacak?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi, peşinat almadan işe girmen esnaflıkta büyük hata olur. Önerim sadece numune değil, küçük ölçekli ön siparişle başlaman. İlk hafta üç kafeden onar adet sipariş al, gerisini zaman gösterir.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Esnaf ve KOBİ'lere yeni finansman desteği! 100 milyar liralık paket hazırlığı - CNN Türk",
+    "Karabük Üniversitesinde “Yapay Zekâ Çağında Yeni Nesil Girişimcilik” - Karabük Üniversitesi Medya",
+    "Tam Finans’a Avrupa’nın En İyi KOBİ Finansman Sağlayıcısı Ödülü - Fintechtime",
+    "DAÜ, Küresel Girişimcilik Haftası’na ev sahipliği yaptı - Kıbrıs Postası",
+    "Annesi ve teyzesiyle birlikte sanayi sitesinde esnaf lokantası açtı - DHA | Demirören Haber Ajansı",
+    "Fethiye Esnaf ve Sanatkarlar Odası Başkanı Demirtaş’tan faizsiz yapılandırma talebi - Gündem Fethiye",
+    "İzmir esnaf teşkilatında vefa örneği: Başkan Ata’dan İlyas Gönen’e moral ziyareti - Erhan Gülenç",
+    "‘Kayıtlı esnaf korunmalı’ - Akdenizmanset",
+    "KOBİ’lere yeşil dönüşüm desteği - Bigpara",
+    "Şanlıurfa'da trafo yine yandı: Esnaf çözüm bekliyor - Ajans Urfa",
+    "Vali Yavuz’dan esnaf ve vatandaş ziyaretleri - Egemen Gzt",
+    "Sakarya'da çiğ köfteci kavgasında yeni gelişme! 68 yaşındaki esnaf tutuklandı - Sözcü Gazetesi"
+  ]
+}
