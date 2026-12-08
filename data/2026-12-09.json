@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-09",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-09",
+  "olusturma": "2026-12-09T00:28+03:00",
+  "karar": {
+    "baslik": "Hazır Damla Sulama Kitleri",
+    "tek_cumle": "Kendi montajı gerektirmeyen, pilli damla sulama setlerini doğrudan hobi bahçesi sahiplerine kapı‑kapı ve yerel pazar satışıyla sunmak.",
+    "nasil_para_kazanir": "Set başına net kâr elde edilir; ilk satışlar peşin alınarak stok maliyeti önceden finanse edilir.",
+    "kime_satilir": "Küçük ölçekli hobi bahçesi sahipleri ve bahçeli evlerde yaşayan şehirli amatör bahçıvanlar.",
+    "baslangic_sermayesi": "4.000 - 7.000 TL",
+    "ilk_adim": "Hafta sonu en yakın iki hobi bahçesi sitesine gidip demo seti göstererek ön sipariş toplamak ve bir KOSGEB başvuru taslağı hazırlamak.",
+    "en_buyuk_risk": "Talep tahmini yapmadan stok bulundurma ve mevsimsel talep dalgalanmaları nakit akışını zorlayabilir.",
+    "masanin_ortak_noktasi": "Kargo maliyetlerini azaltmak için yerel yüz yüze satış ve dağıtım en etkili yöntemdir.",
+    "gerceklik_puani": 6,
+    "puan_gerekcesi": "Pazar potansiyeli var ama talep belirsizliği ve bürokratik destek zorluğu riski artırıyor.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Hobi bahçesi sahipleri ve bahçeli evler için pratik, pilli damla sulama kitleri hazırlayıp satabiliriz. Toptancıdan aldığımız zaman ayarlı musluk aparatını ve damlatıcı hortumları telefondan ilan vererek set halinde adrese kargolarız. Sıfıra yakın montaj zahmeti sunduğumuz bu hazır paketlerden doğrudan ürün başına net kâr kazanırız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu kitlenin gerçek talebi nedir, özellikle düşük gelirli vardiyalı çalışanların bütçesini karşılayabilecek mi? Tek seferlik maliyet ve dağıtım logistiği nasıl kontrol edilecek, kargo masrafları kârı eritecek mi? Rekabetçi fiyat ve destek için KOSGEB desteği almayı planlıyor musunuz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Kargo masrafı evet, kârı eritir ama bu işin aslı yerinde satış. Pazar tezgahında komşu teyzeyle muhabbet edince inandığı gibi satılmaz. İlk on kişiyi bulunduğun sokağı dolaşıp kapı kapı göstererek bulursun, kargo derdi hiç olmaz.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın, kargo maliyetini sıfırlamak için ilk satışı elden yapmak çok daha mantıklı. Vardiyadan sonra kapı kapı gezmek yerine hafta sonu doğrudan yakındaki hobi bahçesi sitelerine gidip numuneyi göstererek sipariş toplarız. İki seti peşin satıp parasını aldıkça bir sonrakinin malzemesini finanse eder, hiç riske girmeyiz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kısa vadeli kapı‑kapı satışta talep tahmini yapmadan stok riski alıyor musunuz, özellikle yağışlı mevsim geçişlerinde talep dalgalanabilir; bu da nakit akışını zorlayabilir. Kargo maliyetini ortadan kaldırmak için yerel ortaklıklar (bahçe kulüpleri, kooperatifler) kurarak sipariş toplama ve teslimi paylaşmak, KOSGEB desteklerinden faydalanıp sermaye maliyetini %30‑40 azaltabilir mi? Eğer bu riskleri ve maliyet avantajlarını net bir planla gösterebilirseniz, deneme aşamasına bir miktar yatırım düşünebilirim; aksi takdirde sürdürülebilir görünmüyor.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Şu KOSGEB desteği için mevzuatı kafanda kurma, o bürokrasi seni yorar. Bahçede pazar günleri çay koy, komşunun bitkisine bak, güveni kazandın mı o kendi komşusuna satar.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Erdoğan açıkladı: KOBİ ve çiftçilere kredi, esnafa yapılandırma - Ekonomi Gazetesi",
+    "KOBİ'lere 7 milyon liralık faizsiz destek: Ön başvurularda son gün yarın - Dünya Gazetesi",
+    "Tam Finans’a Avrupa’nın En İyi KOBİ Finansman Sağlayıcısı Ödülü - Fintechtime",
+    "Elazığ Tuhafiyeciler ve Konfeksiyoncular Esnaf Odası Başkanından İl Müdürümüze Ziyaret - Aile ve Sosyal Hizmetler Bakanlığı",
+    "Milas müftülüğünden esnaf ziyareti - Diyanet Haber",
+    "DAÜ, Küresel Girişimcilik Haftası’na ev sahipliği yaptı - Kıbrıs Postası",
+    "Edirne Esnaf ve Sanatkarlar Odaları Birliği (ESOB) Başkanı Harun Özen, kamu borçlarının ödenmesine yönelik yeni düzenlemeyle esnaf ve sanatkarlara çeşitli kolaylıklar sağlandığını açıkladı. Özen, 3 Aralık 2026 tarihinde Resmi Gazete’de yayımlanarak yürür - Instagram",
+    "Ankara Cumhuriyet Başsavcılığı'nda yeni iş bölümü: 20 başsavcı vekilinin görev dağılımı yeniden belirlendi - Cumhuriyet",
+    "KOSGEB'den KOBİ'lere 7 milyon liralık faizsiz destek: Başvurular için son 24 saat - Notbir",
+    "Fethiye Esnaf ve Sanatkarlar Odası Başkanı Demirtaş’tan faizsiz yapılandırma talebi - Gündem Fethiye",
+    "TESK'e göre her saat başı 43 esnaf kepenk kapatıyor, 103 esnaf açıyor - Ekonomim",
+    "Manavgat’ta İmalatçı KOBİ’lere 7 Milyon TL’ye Kadar Destek - Akdeniz Gerçek"
+  ]
+}
