@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-10",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-10",
+  "olusturma": "2026-12-10T00:46+03:00",
+  "karar": {
+    "baslik": "Ozonlu Sebil Hijyeni",
+    "tek_cumle": "Portatif ozon jeneratörüyle ofis ve esnafın su sebillerini hızlıca hijyenik temizleyerek paket hizmet satmak.",
+    "nasil_para_kazanir": "Her temizlik seansı için sabit ücret alır, cihaz amortismanı ve malzeme maliyetini düşürerek kâr marjı sağlanır.",
+    "kime_satilir": "Küçük işletmeler (çay ocakları, berberler, klinikler) ve ofisler gibi su sebili bulunan esnaflar.",
+    "baslangik_sermayesi": "8.000 - 12.000 TL",
+    "ilk_adim": "Tanıdık iki çay ocağında yarım fiyatla hizmet verip öncesi-sonrası fotoğraf/video çekerek WhatsApp üzerinden referans oluştur.",
+    "en_buyuk_risk": "Müşterilerin ozon temizlikine güvenmemesi ve rakip temizlik firmalarının aynı hizmeti daha ucuza sunması.",
+    "masanin_ortak_noktasi": "Hizmetin düşük maliyetli ekipmanla hızlı bir şekilde sunulabileceği konusunda hemfikirler.",
+    "gerceklik_puani": 7,
+    "puan_gerekcesi": "Pazar dar ama giriş maliyeti düşük, ilk adım uygulanabilir ancak talep belirsiz.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Ofis, klinik ve esnafların ihmal ettiği su sebilleri için yerinde ozonlu hijyenik temizlik hizmeti sunalım. Portatif bir ozon jeneratörü ve gıdaya uygun temizleyicilerle yarım saatte biten işlemden sebil başına ücret kazanırız. Vardiya dışı saatlerde randevuyla çalışarak tüm süreci cep telefonundan rahatça yönetebiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu hizmetin gerçek maliyeti ne, ozon jeneratörleri ve gıda sınıfı temizlik maddeleriyle kâr marjı nasıl? Hedef pazarını sadece su sebilleriyle sınırlamak yeterli mi, daha geniş bir temizlik ihtiyacı var mı? İlk deneme müşterisini nasıl temin edeceksiniz, ön ödeme alacak mısınız?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Ozon aleti 15 bin lira, evde durur. İlk müşteriyi çay ocağından bul, kapora almadan işe başlama. Sebilden başka klima filtresi de boğazda, o da para eder.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Aynen öyle, çay ocakları ve berberler harika bir başlangıç noktası olur. Pakete klima filtresi ve çay kazanı kireç temizliğini de ekleyip \"küçük esnaf hijyen paketi\" yaparız, sepet tutarı katlanır. Bu hafta tanıdık iki esnafa yarım fiyatına yapıp önce-sonra videolarıyla WhatsApp'tan sipariş toplamaya başlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu paketle bir seans başına 150 TL alırsak, ozon cihazı amortismanı ve temizlik maddesi maliyetini 30 TL’ye çekmek zor; kâr marjı %30‑40 kalır. Çay ocakları ve berberlerde talep gerçekten var mı, rakip temizlik firmaları bu hizmeti zaten sunuyor mu? İlk iki müşteriden ön ödeme alıp referans videosu çekmek, sonraki siparişlerde güven yaratır; aksi takdirde nakit akışı riskli olur. Bu koşullarda yatırımcının 10 000 TL’ye bir cihaz ve reklam alması mantıklı, ama ölçeklenebilirlik ve sürdürülebilir talep netleşmeden sermaye koymam zor.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "150 lira bol keseden laf, çay ocağına 75'e girersin ama para eder. Rakip firma kapıyı çalmaz, esnaf ucuz ve hızlı basar. Kırk lira malzeme, elli lira kâr; haftada üç basarsan ayda üç bin net cebine girer.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Elazığ Tuhafiyeciler ve Konfeksiyoncular Esnaf Odası Başkanından İl Müdürümüze Ziyaret - Aile ve Sosyal Hizmetler Bakanlığı",
+    "11 ayda 115 bin esnaf kepenk kapattı - Ekonomi Gazetesi",
+    "Manavgat’ta İmalatçı KOBİ’lere 7 Milyon TL’ye Kadar Destek - Akdeniz Gerçek",
+    "Esnaf Ve Kobi'lere 100 Milyar Liralık Nefes - Analiz Gazetesi",
+    "Ankara Cumhuriyet Başsavcılığında yeni iş bölümü belli oldu - gdh dijital",
+    "ANSİAD 24. Girişimcilik Günleri ödül töreni gerçekleştirildi - Antalya Hürses",
+    "TSO ve Esnaf Odalarından iş birliği mesajı - Bartın Hergün Gazetesi",
+    "KOSGEB'den KOBİ'lere 7 milyon liralık faizsiz destek: Başvurular için son 24 saat - Notbir",
+    "Kasımda e-ticarette yakalanan ivmenin yıl sonu kampanyalarıyla aralıkta sürmesi bekleniyor - Anadolu Ajansı",
+    "Kayseri'de satılığa çıkarılan esnaf binasına alıcı çıktı! Ancak yönetim kabul etmedi - Kayseri Olay Haber",
+    "Aydın Esnaf ve Sanatkârlar Odaları Birliği (AYESOB) Başkanı Muhammet Ali Künkcü, “En büyük AVM bizim çarşı ve pazarlarımızdır” diyerek Aydınlıları alışverişlerinde yerel esnafı tercih etmeye çağırdı. Künkcü, giyimden ayakkabıya, züccaciyeden elektroniğe, - Instagram",
+    "SON DAKİKA… Çağla Tuğaltay cinayetinde yeni gelişme! Gözaltına alınanlar arasında esnaf ve komşu da var - Sabah"
+  ]
+}

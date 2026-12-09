@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-10",
+      "tur": "fikir",
+      "tarih": "2026-12-10",
+      "olusturma": "2026-12-10T00:46+03:00",
+      "baslik": "Ozonlu Sebil Hijyeni",
+      "tek_cumle": "Portatif ozon jeneratörüyle ofis ve esnafın su sebillerini hızlıca hijyenik temizleyerek paket hizmet satmak.",
+      "gerceklik_puani": 7,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-09",
       "tur": "fikir",
       "tarih": "2026-12-09",
@@ -195,5 +205,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-09T00:28+03:00"
+  "guncelleme": "2026-12-10T00:46+03:00"
 }
