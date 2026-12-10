@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-11",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-11",
+  "olusturma": "2026-12-11T02:35+03:00",
+  "karar": {
+    "baslik": "İkinci El Araç Fotoğraf Paketi",
+    "tek_cumle": "Satılık ikinci el araç sahiplerine, fotoğraf ve ilan metni hizmeti sunarak satış hızını artırmak.",
+    "nasil_para_kazanir": "Her araç için sabit 500 TL ücret alınır; maliyetler düşük olduğu için marj elde edilir.",
+    "kime_satilir": "Satışı uzun süren, fotoğraf ve ilan kalitesine zaman ayıramayan bireysel araç sahipleri.",
+    "baslangic_sermayesi": "0 - 2.000 TL",
+    "ilk_adim": "Çevredeki 5-10 satılık araç sahibine doğrudan teklif verip bir deneme paketi sunmak.",
+    "en_buyuk_risk": "Müşterilerin fotoğraf ve ilan hizmeti için ekstra ödeme yapmaya istekli olmaması.",
+    "masanin_ortak_noktasi": "Hizmetin talep görmesi ve kârlı olması konusunda ortak şüphe var.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Düşük talep ve düşük kâr marjı riski yüksek.",
+    "karar": "Uzak dur",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "İkinci el araç satan ama vakti olmayan bireysellere yönelik yerinde ilan fotoğrafçılığı ve metin hazırlama hizmeti verelim. Akıllı telefonla aracı doğru açılardan fotoğraflayıp kusurları şeffafça anlatan profesyonel ilan kurarak araç başına sabit ücret alırız. Sıfır sermayeyle hemen bu hafta çevremizdeki satılık araçlarla işe başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu hizmetin fiyatını nasıl belirliyorsun, satıcılar ne kadar ödeyecek, rakip fotoğrafçılık uygulamaları var mı? Tek tek ilanları yaparken haftada kaç araç çekebileceğini ve iş gücü maliyetini netleştir. Şimdi başlamanın avantajı ne, gerçekten acil bir ihtiyaç mı?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Çarşıda araç satan herkes telefonla fotoğraflar, kim para verir ki? Rakipler çok, fiyat da ucuz olacak. Gerçek ihtiyaç değil, lüks.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısınız, sadece fotoğrafa kimse para vermez; hedefimiz aylardır satılmayan araç sahipleri. Biz 500 liraya doğru açılardan çekim, şeffaf durum özeti ve piyasa fiyat analizi sunan hızlı satış paketi veririz. Vardiya çıkışında haftada üç araç bile sıfır sermayeyle cebe net ek kazanç bırakır.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Fiyat 500 TL makul görünse de, satıcıların ek 500 TL’ye değer görmesi zor; çoğu fotoğrafını kendisi çeker. Haftada 3 araçla 1 500 TL gelir, giderler (yol, zaman) neredeyse aynı, kâr %20‑30’da kalır. Şimdi girişim riskli; daha yüksek hacimli, tekrarlayan gelir modeli yoksa yatırımı geri çekiyorum.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "500 lira için kim kapı kapı dolaşır, bu iş çarşıda tutmaz. Satıcı çekirdeği yutar, biz yoruluruz; bu cepte kalmaz.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "VALİ SEZER’DEN ESNAF VE VATANDAŞLARA KANDİL ZİYARETİ - Batman Belediyesi",
+    "Bağcılar’da esnaf konuştu, talepler kayıt altına alındı - Diyarbakır Büyükşehir Belediyesi",
+    "Ömer Aras: KOBİ’ler büyük sanayinin omurgası, omurga kırılırsa gövde ayakta kalamaz - Ekonomi Gazetesi",
+    "Güney Kıbrıs’taki işletmelerin yüzde 99,9’unu KOBİ’ler oluşturuyor - Epey",
+    "Trump'tan Çin'e ticaret ateşkesi mesajı: Süreyi uzatacağız - Foreks.com",
+    "Günde 344 esnaf kepenk kapattı - Gazete Oksijen",
+    "Malatya'da esnaf lokantasında patlama: Yaralılar var! - Cumhuriyet",
+    "VakıfBank'a KOBİ finansmanından cifte ödül - Dünya Gazetesi",
+    "458,8 milyar TL’lik esnaf kredisinden Diyarbakır’a yüzde 1,42 pay düştü - Bianet",
+    "Lalapaşa Kaymakamı Nalbant, esnaf ve vatandaşlarla bir araya geldi Lalapaşa Kaymakamı Furkan Recep Nalbant, ilçe pazar yerini ziyaret ederek esnaf ve vatandaşlarla buluştu. Lalapaşa Kaymakamlığından yapılan açıklamaya göre, Nalbant, İlçe Emniyet A - Instagram",
+    "Sakarya'da çiğ köfteci kavgasında yeni gelişme! 68 yaşındaki esnaf tutuklandı - Sözcü Gazetesi",
+    "Esnaf Odaları Temsilcilerinden İTSO’ya Ziyaret - 8 Gün Haber"
+  ]
+}
