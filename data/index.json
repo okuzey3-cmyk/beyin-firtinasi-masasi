@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-12",
+      "tur": "fikir",
+      "tarih": "2026-12-12",
+      "olusturma": "2026-12-12T00:20+03:00",
+      "baslik": "İkinci El Kıyafet Komisyon Hizmeti",
+      "tek_cumle": "Kullanıcıların dolaplarındaki yüksek değerli kıyafet ve aksesuarları alıp, fotoğraf çekerek ikinci el platformlarında satıp %30 komisyon kazanmak.",
+      "gerceklik_puani": 4,
+      "karar": "Uzak dur"
+    },
+    {
       "id": "2026-12-11",
       "tur": "fikir",
       "tarih": "2026-12-11",
@@ -215,5 +225,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-11T02:35+03:00"
+  "guncelleme": "2026-12-12T00:20+03:00"
 }

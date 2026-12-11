@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-12",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-12",
+  "olusturma": "2026-12-12T00:20+03:00",
+  "karar": {
+    "baslik": "İkinci El Kıyafet Komisyon Hizmeti",
+    "tek_cumle": "Kullanıcıların dolaplarındaki yüksek değerli kıyafet ve aksesuarları alıp, fotoğraf çekerek ikinci el platformlarında satıp %30 komisyon kazanmak.",
+    "nasil_para_kazanir": "Satılan her ürünün net tutarından %30 komisyon alınır; kargo ve iade masrafları alıcıdan tahsil edilir.",
+    "kime_satilir": "Zamanı olmayan, dolaplarında kullanılmayan yüksek değerli kıyafet ve çanta sahibi şehirli tüketiciler.",
+    "baslangic_sermayesi": "5.000 - 10.000 TL",
+    "ilk_adim": "Çevredeki 10-15 potansiyel yüksek değerli ürünü toplamak, fotoğraf çekmek ve bir ikinci el platformunda listelemek.",
+    "en_buyuk_risk": "Güven eksikliği nedeniyle müşterilerin değerli ürünlerini teslim etmeyi reddetmesi.",
+    "masanin_ortak_noktasi": "Komisyon oranının yüksek olması ve kargo/iade masraflarının alıcıdan tahsil edilmesi gerektiği konusunda hemfikirler.",
+    "gerceklik_puani": 4,
+    "puan_gerekcesi": "Yüksek risk ve sermaye ihtiyacı, mevcut rekabet ve güven sorunları nedeniyle uygulanabilirliği düşük.",
+    "karar": "Uzak dur",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "İnsanların dolaplarında bekleyen kaliteli kıyafet ve aksesuarlarını komisyonla onlar adına ikinci el uygulamalarında satma hizmeti başlatalım. Vakti olmayan kişilerin ürünlerini teslim alıp fotoğraflarını çekerek ilanları tamamen telefondan yöneteceğiz. Sıfır sermayeyle bu hafta yakın çevremizden parça toplayıp her satıştan yüzde otuz komisyon kazanabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Komisyon %30 mü? Kargo, paketleme ve iade maliyetleri kim karşılayacak, kâr marjı nasıl korunacak? Rekabetçi platformlar var, neden tüketiciler sizin hizmetinizi tercih etsin? İlk hafta kaç ürün toplayıp satmayı hedefliyorsunuz, sermaye ihtiyacınız ne?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Komisyon masrafı sana kaldıysa kâr marjı batar. Çarşıda kargo ve paketleme parası komisyonu yutar, müşteri kârını senden beklemez. İade başı elli lira verin, o zaman konuşalım.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısınız, bu yüzden kargo ve platform kesintilerini net satış tutarından düşüp komisyonu öyle hesaplayacağız. İkinci el platformlarında zaten kargoyu çoğu zaman alıcı ödüyor, biz de sadece kaban veya çanta gibi yüksek değerli ürünlere odaklanacağız. Bu sayede ufak masraflar kazancımızı eritmez, kârımız garanti olur.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Komisyon %30'da kalıcı bir kâr sağlamak zor; kargo ve iade masrafları alıcıdan alınsa bile platform kesintileri ve düşük fiyatlı ürünlerde marj hâlâ dar. İlk hafta en az 20 yüksek değerli parça satmadan giderleri karşılayamazsınız, sermaye ihtiyacınız 5‑10 bin TL. Bu riskli görünüyorsa, yatırım yapmam.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Bu iş kâğıt üzerinde güzel ama sokakta kim sana yüksek fiyatlı çantayı emanet eder? Güven inşası yıllar sürer, senin ilk haftan bile yok. Bir de o on parçayı aramak için çarşı dolaşmak seni bitirir.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "VALİ SEZER’DEN ESNAF VE VATANDAŞLARA KANDİL ZİYARETİ - Batman Belediyesi",
+    "Bağcılar’da esnaf konuştu, talepler kayıt altına alındı - Diyarbakır Büyükşehir Belediyesi",
+    "Başkan Görgel, Pazarcık’ta Esnaf ve Vatandaşlarla Bir Araya Geldi - Kahramanmaraş Büyükşehir Belediyesi",
+    "Genç Ar-ge Girişimcilik Kış Kampı Başlıyor! - İstanbul İl Milli Eğitim Müdürlüğü",
+    "Tek Bir “Mikro” Yok: KOBİ Bankacılığında Odaklı Segmentasyon Dönemi - Fintechtime",
+    "YENİ Partili Dinçer: “Esnaf patır patır iş yerini kapatmaya başladı” - Anka Haber",
+    "Edirne'de esnaf böyle dert yandı: '2 senedir akıcı bir Bulgar turist gelişi yok, işlerimiz çok düştü' - Cumhuriyet",
+    "Trump'tan Çin'e ticaret ateşkesi mesajı: Süreyi uzatacağız - Foreks.com",
+    "458,8 milyar TL’lik esnaf kredisinden Diyarbakır’a yüzde 1,42 pay düştü - Bianet",
+    "Lalapaşa Kaymakamı Nalbant, esnaf ve vatandaşlarla bir araya geldi Lalapaşa Kaymakamı Furkan Recep Nalbant, ilçe pazar yerini ziyaret ederek esnaf ve vatandaşlarla buluştu. Lalapaşa Kaymakamlığından yapılan açıklamaya göre, Nalbant, İlçe Emniyet A - Instagram",
+    "KOBİ’lere KOSGEB desteği: 15 banka ve 3 kefalet kurumuyla finansman imkanı - İstanbul Ticaret Gazetesi",
+    "Esnaf Garanti BBVA ile anlaşma imzaladı - Tek Referans"
+  ]
+}
