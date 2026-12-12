@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-13",
+      "tur": "fikir",
+      "tarih": "2026-12-13",
+      "olusturma": "2026-12-13T01:46+03:00",
+      "baslik": "Yasal Uyumluluk Seti Satışı",
+      "tek_cumle": "Airbnb ve apart sahiplerine yeni turizm kiralama yasasına uyum sağlamaları için yangın tüpü, dedektör ve levha içeren hazır setler satmak.",
+      "gerceklik_puani": 7,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-12",
       "tur": "fikir",
       "tarih": "2026-12-12",
@@ -225,5 +235,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-12T00:20+03:00"
+  "guncelleme": "2026-12-13T01:46+03:00"
 }

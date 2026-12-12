@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-13",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-13",
+  "olusturma": "2026-12-13T01:46+03:00",
+  "karar": {
+    "baslik": "Yasal Uyumluluk Seti Satışı",
+    "tek_cumle": "Airbnb ve apart sahiplerine yeni turizm kiralama yasasına uyum sağlamaları için yangın tüpü, dedektör ve levha içeren hazır setler satmak.",
+    "nasil_para_kazanir": "Setleri toptan 1.500 TL alıp 3.000 TL'ye satarak kâr elde edilir; ilk hafta beş müşteri hedeflenir.",
+    "kime_satilir": "Yeni yasal düzenlemelerden etkilenen kısa dönem kiralama ev sahipleri ve apart yöneticileri.",
+    "baslangic_sermayesi": "2.000 - 5.000 TL",
+    "ilk_adim": "Yerel apart yöneticileri ve kiralama gruplarıyla yüz yüze toplantılar ayarlayarak ilk beş müşteriyi temin etmeye çalışın.",
+    "en_buyuk_risk": "Yasal gerekliliklerin sık sık değişmesi ve güncellenmiş belge/malzeme ihtiyacının kâr marjını düşürmesi.",
+    "masanin_ortak_noktasi": "Müşterilerin denetim korkusu ve bu korkuyu giderecek bir çözüm ihtiyacı ortak görüş.",
+    "gerceklik_puani": 7,
+    "puan_gerekcesi": "Müşteri ihtiyacı var ama yasal değişiklik riski yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Yeni turizm kiralama yasası yüzünden Airbnb ve apart sahipleri ceza yememek için yangın tüpü, dedektör ve zorunlu levha arıyor. Toptancıdan bu parçaları toplayıp hazır \"yasal uyum seti\" olarak ev sahiplerine satabiliriz. Sermayesi on bin liranın altında kalır, siparişleri telefondan alıp vardiya çıkışında kargolarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu setin maliyeti ve tedarik süresi nedir, ceza riskini nasıl ölçüyorsunuz? Yasal denetimlerde sürekli güncel kalmak ek bir maliyet yaratmaz mı? İlk haftada kaç ev sahibine ulaşabileceğinizi ve ortalama kar marjınızı netleştirir misiniz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Ağabey, o seti toplayıp satmak zanaat değil, bürokrasi başı. Apartçının derdi yangın değil, kapısına yapıştırılacak ceza kağıdı. İlk müşterini bulmak için enjeksiyonu yapıp fişi çekmekten başka çare yok.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın abi, adamın tek korkusu denetimde mühürlenmek, biz de tam o derdi çözüyoruz. Setin toptan maliyeti bin beş yüz lira; üç bine satıp ilk hafta yerel ev sahibi gruplarından beş kişiye ulaşsak temiz kazanç. Sıfır bürokrasi; hazır resmi kontrol listesini kutuya koyup kapısına kargoluyoruz, ev sahibinin ceza riskini sıfırlıyoruz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Maliyet ve kar hesabı net, ama denetim kurallarının her ay değişmesi riski var; güncel belge ve eğitim maliyeti eklenirse marj düşer. İlk hafta beş ev sahibi hedefi gerçekçi mi, pazarlama kanalı ne olacak? Eğer sürdürülebilir güncelleme planı yoksa yatırımı çekiyorum.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi, kurallar değişse de tüpün rafı sabit, adamın korkusu da öyle. İlk haftada beş kişi almak için apart yöneticilerine bizzat git, telefonla değil. Bu işte güvendir, kargo değil.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Başkan Görgel, Pazarcık’ta Esnaf ve Vatandaşlarla Bir Araya Geldi - Kahramanmaraş Büyükşehir Belediyesi",
+    "Tek Bir “Mikro” Yok: KOBİ Bankacılığında Odaklı Segmentasyon Dönemi - Fintechtime",
+    "YENİ Partili Dinçer: “Esnaf patır patır iş yerini kapatmaya başladı” - Anka Haber",
+    "MHP'den TBMM'de esnaf ve işletmeler için 'borç düzenlemesi' çağrısı - Cumhuriyet",
+    "Esnaf Garanti BBVA ile anlaşma imzaladı - Tek Referans",
+    "KOBİ’lere KOSGEB desteği: 15 banka ve 3 kefalet kurumuyla finansman imkanı - İstanbul Ticaret Gazetesi",
+    "İzmir Esnaf Teşkilatı Yalçın Ata’nın arkasında - Yeni Asır",
+    "Boğaziçi Beton'dan 600 milyon TL'lik yeni iş anlaşması - Foreks.com",
+    "Haberler | TTI İzmir’de 2027 turizmi için yeni iş bağlantıları kuruldu - İzmir Büyükşehir Belediyesi",
+    "Esnaf Odası'nda sular durulmuyor... Yüreğimizin yettiğini gösterdim! - Gündeme Bakış",
+    "Kahramanmaraş Valisi Musa Işın ile esnaf arasında gülümseten diyalog: \"Vasfınız nedir?\" - Sözcü Gazetesi",
+    "Muğla’da esnaf odaları başkanların performansı ve üye memnuniyeti araştırılacak - Haberci TV"
+  ]
+}
