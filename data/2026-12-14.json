@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-14",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-14",
+  "olusturma": "2026-12-14T01:19+03:00",
+  "karar": {
+    "baslik": "Mini Rahatlama Kiti",
+    "tek_cumle": "Ofis çalışanları ve esnafa bel ağrısını hafifletecek direnç bandı ve masaj topu içeren kit satmak.",
+    "nasil_para_kazanir": "Kitleri toptan alıp perakende fiyatla satarak kâr elde edilir, ek video içeriğiyle fiyat artışı sağlanır.",
+    "kime_satilir": "Ofis çalışanları, küçük işletme sahipleri ve fiziksel iş yapan esnaf.",
+    "baslangic_sermayesi": "3.000 - 6.000 TL",
+    "ilk_adim": "Yerel tedarikçiden 20 adet numune al, bir video çek ve doğrudan tanıdık esnafa deneme fırsatı sun.",
+    "en_buyuk_risk": "Fiyat farkı ve rekabet karşısında talep yetersizliği.",
+    "masanin_ortak_noktasi": "Güvenilir yüz yüze satış ve peşin nakit toplama ihtiyacı ortak bir noktadır.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Müşteri güveni ve dağıtım planı eksik, kâr marjı düşük.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Masa başı çalışanlar ve esnaf bel boyun ağrısından kırılıyor, onlara toptan aldığımız direnç bandı ve masaj topundan oluşan mini rahatlama kiti sunalım. Seti 150 liraya toplayıp çevremizdeki ofislere ve tanıdıklara 400 liradan doğrudan satarız. Bu hafta internetten 20 parça numune alıp hemen sipariş toplayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Fiyat farkı çok yüksek; 150 TL’ye alıp 400 TL’ye satmak için hangi ek değer sunulacak, rakip nerede ve maliyet ne kadar? İlk sipariş 20 adetle başlayınca geri dönüş süresi ve nakit akışı nasıl sağlanacak? Şimdi bu kitleye ulaşmak için gerçek bir dağıtım kanalı var mı?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Komşu, 150 lira kargo ile 400 lira satış hayal. Sen önce kapı kapı dolaşıp ojiyle belini ovuştur, karşılığında numune al. Ünvanı kuran pazarcı gibi, güveni satarsan para çıkar.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısınız, fiyatı 250 liraya çekip içine karekodla açılan üç dakikalık egzersiz videosu ekleyelim. Fabrikada vardiya çıkışında ya da sanayideki tanıdık esnafa ürünü bizzat deneterek satarız. Güveni yüz yüze sağlayıp sıcak parayı peşin toplar, siparişi öyle büyütürüz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Fiyatı 250 TL’ye çıkarmak hâlâ düşük kâr marjı bırakıyor; ek video maliyeti ve kargo hâlâ kâğıt üzerindeki rakamları zorlayabilir. Rakipler (online spor mağazaları, yerel spor salonları) benzer paketleri çok daha ucuza sunabiliyor. Şu anki dağıtım ve nakit planı net olmadığı sürece yatırım yapmam.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Direnç bandını Bim'den 20 liraya alırsın, videoyu da telefonunla çeker satarsın. Kargo yok, elden nakit, dükkânın önünde denedirsin. Güven satarsan 250 lira da olur, 150 lira da; önemli olan peşin parayı cebe koymak.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Başkan Görgel, Pazarcık’ta Esnaf ve Vatandaşlarla Bir Araya Geldi - Kahramanmaraş Büyükşehir Belediyesi",
+    "Genç Ar-ge Girişimcilik Kış Kampı Başlıyor! - İstanbul İl Milli Eğitim Müdürlüğü",
+    "Tek Bir “Mikro” Yok: KOBİ Bankacılığında Odaklı Segmentasyon Dönemi - Fintechtime",
+    "YENİ Partili Dinçer: “Esnaf patır patır iş yerini kapatmaya başladı” - Anka Haber",
+    "Esnaf Garanti BBVA ile anlaşma imzaladı - Tek Referans",
+    "MHP'den TBMM'de esnaf ve işletmeler için 'borç düzenlemesi' çağrısı - Cumhuriyet",
+    "İzmir Esnaf Teşkilatı Yalçın Ata’nın arkasında - Yeni Asır",
+    "Esnaf Odası'nda sular durulmuyor... Yüreğimizin yettiğini gösterdim! - Gündeme Bakış",
+    "Kahramanmaraş Valisi Musa Işın ile esnaf arasında gülümseten diyalog: \"Vasfınız nedir?\" - Sözcü Gazetesi",
+    "Gümüşhane’de 215 Esnaf Kepenk Kapattı! Yeni Açılan İşletmelerin Sayısı Dikkat Çekti - Gümüşkoza Gazetesi",
+    "Muğla’da esnaf odaları başkanların performansı ve üye memnuniyeti araştırılacak - Haberci TV",
+    "Memduh Büyükkılıç’tan Hunat ve Sivas Caddesi’nde esnaf ziyareti! - Kayseri Haber"
+  ]
+}

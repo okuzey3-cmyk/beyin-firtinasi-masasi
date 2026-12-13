@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-14",
+      "tur": "fikir",
+      "tarih": "2026-12-14",
+      "olusturma": "2026-12-14T01:19+03:00",
+      "baslik": "Mini Rahatlama Kiti",
+      "tek_cumle": "Ofis çalışanları ve esnafa bel ağrısını hafifletecek direnç bandı ve masaj topu içeren kit satmak.",
+      "gerceklik_puani": 5,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-13",
       "tur": "fikir",
       "tarih": "2026-12-13",
@@ -235,5 +245,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-13T01:46+03:00"
+  "guncelleme": "2026-12-14T01:19+03:00"
 }
