@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-15",
+      "tur": "fikir",
+      "tarih": "2026-12-15",
+      "olusturma": "2026-12-15T00:29+03:00",
+      "baslik": "Eski Dükkan Demirbaşları Eşleştirme",
+      "tek_cumle": "Kapanan dükkanların vitrin, terazi vb. demirbaşlarını yeni açan esnafla telefonla eşleştirip komisyon almak.",
+      "gerceklik_puani": 6,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-14",
       "tur": "fikir",
       "tarih": "2026-12-14",
@@ -245,5 +255,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-14T01:19+03:00"
+  "guncelleme": "2026-12-15T00:29+03:00"
 }

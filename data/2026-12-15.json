@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-15",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-15",
+  "olusturma": "2026-12-15T00:29+03:00",
+  "karar": {
+    "baslik": "Eski Dükkan Demirbaşları Eşleştirme",
+    "tek_cumle": "Kapanan dükkanların vitrin, terazi vb. demirbaşlarını yeni açan esnafla telefonla eşleştirip komisyon almak.",
+    "nasil_para_kazanir": "Her başarılı eşleşmeden %5‑%10 komisyon alınır; işlem hacmi arttıkça gelir artar.",
+    "kime_satilir": "Kapanmakta olan fiziksel dükkan sahipleri ve yeni dükkan açan yerel esnaflar.",
+    "baslangic_sermayesi": "2.000 - 5.000 TL",
+    "ilk_adim": "Bu hafta üç kapanan dükkanı ziyaret edip demirbaş envanterini çıkarıp potansiyel alıcılarla telefonla iletişime geçmek.",
+    "en_buyuk_risk": "Komisyon oranının yüksek algılanması ve taşıma sorumluluğu nedeniyle işlem hacminin düşük kalması.",
+    "masanin_ortak_noktasi": "Platform telefonla eşleştirme yapacak, komisyon alacak ve taşıma sorumluluğu alıcıda olacak.",
+    "gerceklik_puani": 6,
+    "puan_gerekcesi": "Pazar var ama ölçeklenebilirlik ve riskler yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Gündemde gördüm, her saat onlarca esnaf kapanıp yüzlercesi açılıyor. Biz de kapanan dükkanların elden çıkarmak istediği raf, vitrin ve terazi gibi demirbaşları yeni açan esnafla telefondan eşleştirip komisyon alalım. Sıfır sermayeyle, sadece yerel ilanları ve esnafı tarayarak bu hafta hemen başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde komisyon oranı ne kadar olacak, esnafın yeni alıcı bulma sürecinde ne kadar zaman harcayacağını ve demirbaşların taşıma maliyetini nasıl karşılayacağız? Ayrıca, kapalı dükkanların stoklarını dijital ortamda güncel tutmak için ne kadar veri toplama ve doğrulama gerekir? Rakip platformlar var mı, bu girişimin farkı neye dayanıyor?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Taşıma parası yeni alıcıya aittir, biz sadece telefonla karşılığı buluruz. Komisyon binde beş, esnafın sıfır alacak kaybetmesi karşılığında makul. Bu hafta üç kapanan dükkana gidip stok listesini çek.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Binde beş bizi kurtarmaz, yüzde on komisyonla çalışırsak iki taraf da memnun kalır çünkü sıfır ekipman ateş pahası. Taşıma derdimiz yok, alıcı kamyonetini ayarlar. Yarın sahibinden kiralık dükkan ilanlarını arayıp devredenlerle açacak olanları telefondan eşleştirmeye başlıyorum.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Komisyonu %10’a çıkarmak, hem alıcı hem satıcı için maliyet artışı demektir; bu oranla işlem hacmini sürdürebilir miyiz? Taşıma sorumluluğu alıcıda, ama hasar ya da gecikme durumunda sorumluluk kime düşecek? Rakip benzeri platformlar var; farkımız sadece %5 fark mı, yoksa gerçek bir katma değer sunuyor muyuz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Yüzde on komisyonla esnaf hemen sıfır alıverir, biz de kapı önüne konuruz. Binde beş makul, taşıma hasar riski de tarafların kendi aralarındaki akit işi. Bu hafta üç dükkan gez, stoku çek, masanın son sözü de bu olsun.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Başkan Büyükkılıç, Hunat Mahallesi’nde Esnaf ve Vatandaşla Buluştu - Kayseri Büyükşehir Belediyesi",
+    "Genç Ar-ge Girişimcilik Kış Kampı Başlıyor! - İstanbul İl Milli Eğitim Müdürlüğü",
+    "Kuyumcunun üzerine benzin döküp soymaya çalıştı. Esnaf kovaladı, sivil polis yakaladı - NTV Haber",
+    "Esnaf yılbaşı alışverişi hareketliliğine odaklandı - Sözcü Gazetesi",
+    "Verilen sözler tutulmadı, Diyarbakırlı depremzede esnaf: ‘Sabrımız tükendi’ - İlke TV",
+    "TESK'e göre her saat başı 43 esnaf kepenk kapatıyor, 103 esnaf açıyor - Ekonomim",
+    "Muğla’da esnaf odaları başkanların performansı ve üye memnuniyeti araştırılacak - Haberci TV",
+    "MHP'den TBMM'de esnaf ve işletmeler için 'borç düzenlemesi' çağrısı - Cumhuriyet",
+    "» 2025’te yüzde 52 arttı: e-ticaret hacmi 4,57 trilyon lira oldu - 10Haber",
+    "Esnaf Odası’ndan Kaymakam Arslan’a ziyaret - Karasu Haberleri",
+    "Bakan Şimşek'ten esnaf, çiftçi, emekli açıklaması - Finans haberlerinin doğru adresi - Mynet Finans Haber - Mynet Finans",
+    "Haberler | İzmir ile Ukrayna arasında yeni iş birliği adımı - İzmir Büyükşehir Belediyesi"
+  ]
+}
