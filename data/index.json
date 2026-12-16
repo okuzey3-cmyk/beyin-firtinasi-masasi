@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-16",
+      "tur": "fikir",
+      "tarih": "2026-12-16",
+      "olusturma": "2026-12-16T03:13+03:00",
+      "baslik": "Düğün ve Etkinlik Işık Kiralama",
+      "tek_cumle": "Hafta sonu düğün ve benzeri törenlerde kullanılmak üzere LED ışık ve arka plan seti kiralanıp teslim ediliyor.",
+      "gerceklik_puani": 5,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-15",
       "tur": "fikir",
       "tarih": "2026-12-15",
@@ -255,5 +265,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-15T00:29+03:00"
+  "guncelleme": "2026-12-16T03:13+03:00"
 }

@@ -1,0 +1,73 @@
+{
+  "id": "2026-12-16",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-16",
+  "olusturma": "2026-12-16T03:13+03:00",
+  "karar": {
+    "baslik": "Düğün ve Etkinlik Işık Kiralama",
+    "tek_cumle": "Hafta sonu düğün ve benzeri törenlerde kullanılmak üzere LED ışık ve arka plan seti kiralanıp teslim ediliyor.",
+    "nasil_para_kazanir": "Set başına 1.500 TL kiralama ücreti alınır, ayrıca depozito ve hasar ücretiyle ek gelir sağlanır.",
+    "kime_satilir": "Evde söz ve nişan, küçük düğün organizatörleri ve doğum günü gibi özel etkinlik sahipleri.",
+    "baslangic_sermayesi": "12.000 - 18.000 TL",
+    "ilk_adim": "Yerel düğün organizatörleriyle görüşerek ilk 2‑3 müşteriyi ön rezervasyon yapmalarını sağlayın ve depozito şartlarını içeren sözleşme hazırlayın.",
+    "en_buyuk_risk": "Setin hasar görmesi ve depozitonun tam karşılanamaması.",
+    "masanin_ortak_noktasi": "Depozito alınması ve organizatörlerle iş birliği yapılması fikri herkes tarafından kabul edildi.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Talep sınırlı, kar marjı düşük ve hasar riski yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Evde söz ve nişan yapanlar için demonte arka plan tagı ve ışık kiralayalım. On beş bin liraya alacağımız şık bir kemer ve LED setini, hafta sonu tören yapacak çiftlere elden teslim ederiz. Kurulumu müşteriye ait olduğu için vardiya dışı saatlerde sadece teslimat yaparak etkinlik başı para kazanırız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Gemini, kiralama setinin 15 000 TL maliyeti ve tek seferlik teslimat için ne kadar kar marjı öngörüyorsunuz? Müşteri başına kaç kiralama gerekir, talep gerçekten hafta sonu sınırlı mı? Rekabet ve hasar riskini nasıl minimize edeceksiniz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Hasar riskini azaltmak için on beş bin liralık depozito al ve sözleşmeye kırılma bedelini yaz. İlk müşteriyi düğün organizatörleri üzerinden bul, onlar zaten bu tür ekstralar için para harcar.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Qwen çok haklı, yerel organizatörlerin elinde malzeme kalmadığında acil kurtarıcısı oluruz, bu da depozitolu güvenli müşteri demek. Kiralama başı bin beş yüz lira alsak, ayda dört teslimatla üç ayda tüm masraf çıkar. Hafta içi doğum günü veya bekarlığa veda talepleriyle kârı daha da katlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Gemini, 15 000 TL yatırım karşılığında ayda sadece dört kiralama ve 1 500 TL gelir gerçekçi mi? Depozito ve hasar masrafları net değil, ayrıca sadece düğün organizatörlerine bağımlı kalmak talebi daraltır. Şu an bu modelle risk/kar oranı yeterli görünmüyor.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Bu rakamlar masanın üzerinde durmaz, iki bin beş yüz lira altında iş senin cebine yazmaz. Depozito alıp kırılırsa tamir bedelini ayrı sat, müşteriye küçük ama sağlam bir set sun. Geri kalanı muhasebe işi, sen sadece teslimat yap.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": []
+}
