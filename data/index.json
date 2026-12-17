@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-17",
+      "tur": "fikir",
+      "tarih": "2026-12-17",
+      "olusturma": "2026-12-17T13:54+03:00",
+      "baslik": "Haftalık Paspas Değişim Aboneliği",
+      "tek_cumle": "Mahalle esnafına haftalık paspas değişimi sunarak temizlik sorunu çözülür ve abonelik ücretiyle gelir elde edilir.",
+      "gerceklik_puani": 6,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-16",
       "tur": "fikir",
       "tarih": "2026-12-16",
@@ -265,5 +275,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-16T03:13+03:00"
+  "guncelleme": "2026-12-17T13:54+03:00"
 }

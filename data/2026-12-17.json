@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-17",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-17",
+  "olusturma": "2026-12-17T13:54+03:00",
+  "karar": {
+    "baslik": "Haftalık Paspas Değişim Aboneliği",
+    "tek_cumle": "Mahalle esnafına haftalık paspas değişimi sunarak temizlik sorunu çözülür ve abonelik ücretiyle gelir elde edilir.",
+    "nasil_para_kazanir": "Abonelik ücreti ve paspas kiralama farkından kâr sağlanır; yıkama maliyeti toplu anlaşma ile düşük tutulur.",
+    "kime_satilir": "Küçük ölçekli dükkanlar, berberler, butik sahipleri gibi mahalle esnafı.",
+    "baslangic_sermayesi": "4.000 - 9.000 TL",
+    "ilk_adim": "İlk 10 dükkanla ücretsiz deneme anlaşması yapıp paspasları temin edip dağıtmak.",
+    "en_buyuk_risk": "Paspas temini ve yıkama maliyetlerinin beklenenden yüksek çıkması.",
+    "masanin_ortak_noktasi": "Üç taraf da maliyet ve iş gücü konusundaki belirsizlikleri vurguluyor.",
+    "gerceklik_puani": 6,
+    "puan_gerekcesi": "Maliyet ve rekabet riskleri yüksek, ancak düşük sermaye ve yerel talep potansiyeli var.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Kışın dükkanların en büyük derdi içeri taşınan çamur ve toz; mahalle esnafına haftalık temiz paspas değişim aboneliği başlatalım. Dayanıklı toz tutucu paspasları berber ve butiklere verip, haftada bir kirlisini temizle değiştirerek düzenli abonelik ücreti kazanırız. Düşük sermayeyle, vardiya çıkışında kapıdan teslim ederek bu hafta hemen mahallemizde başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kim bu paspasları temin edecek, maliyeti ne, kiralama gelirine karşılık ne kadar kâr bekleniyor? Haftada bir değişim için ekstra işgücü ve taşıma masrafları var; bu maliyetleri nasıl minimize edeceğiz? Rakip temizlik hizmetleri var, onlarla nasıl rekabet edeceğiz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Oğlum, paspası senin yerine ben yıkarım, sen malı nereden bulacaksın? Kargo da pahalı, kâr marjı ince, senin vardiya çıkışı yetmez. Bir de berberin önüne koyduğunda kimin sorumluluğu?",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Abi kargoyla değil, sadece kendi caddemizdeki on dükkanla yürüyerek başlıyoruz. Paspasları toptancıdan ucuza alıp kirlileri mahalledeki oto yıkamayla anlaşıp topluca yıkatırız, vardiya çıkışı on beş dakikada elden teslim ederiz. Esnafı çamur yıkama derdinden ayda üç paket sigara parasına kurtarınca herkes kazanır.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Paspasların temini, yıkama ve dağıtım maliyetlerini net bir tabloyla göstermezsen yatırım riski çok yüksek; haftada bir değişim için ek işçi ve taşıma masrafları kârı eritebilir. Rakip temizlik hizmetlerinin fiyatları ve hizmet kapsamı ne kadar? Şu anki planla 1‑2 ay içinde geri dönüş beklemek gerçekçi mi?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Oğlum, oto yıkamaya toplu yıkama parası zaten kârı yer. Esnaf paspası değil, kapısının temiz olmasını ister. Sen bu hafta kırk dükkanın önüne yürüyerek temizlik anketi at, gerisini müşteri belirler.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Genç Ar-ge Girişimcilik Kış Kampı Başlıyor! - İstanbul İl Milli Eğitim Müdürlüğü",
+    "Halkbank Hubrica Girişimcilik ve İnovasyon Merkezi Açıldı! - Webrazzi",
+    "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi’ni Açtı - Fintechtime",
+    "Esnaf ve yurttaşların katkısıyla 400 ton bitkisel atık yağ toplandı - Diyarbakır Büyükşehir Belediyesi",
+    "Seyitgazi Müftülüğünden esnaf ziyareti - Diyanet Haber",
+    "Kuyumcunun üzerine benzin döküp soymaya çalıştı. Esnaf kovaladı, sivil polis yakaladı - NTV Haber",
+    "E - ticaret ve perakende sektöründe idari para cezalarına yüzde 27,83 zam - Foreks.com",
+    "Esnaf yılbaşı alışverişi hareketliliğine odaklandı - Sözcü Gazetesi",
+    "Koalay Sigorta’dan KOBİ’lere iş sürekliliğini koruyan poliçe çağrısı - Sigorta Medya",
+    "Ödeal ve İstanbul Taksiciler Esnaf Odası'ndan taksi sektörünün dönüşümüne 1 milyar TL’lik destek - Para Dergi",
+    "MİB Başkanı İğrek: KOBİ’lerin SKDM’ye hazırlığı desteklenmeli - Ekonomi Gazetesi",
+    "MHP'den TBMM'de esnaf ve işletmeler için 'borç düzenlemesi' çağrısı - Cumhuriyet"
+  ]
+}
