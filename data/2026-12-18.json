@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-18",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-18",
+  "olusturma": "2026-12-18T13:28+03:00",
+  "karar": {
+    "baslik": "Ofis Meyve Kasası Aboneliği",
+    "tek_cumle": "Küçük işletmelere haftalık taze meyve kasası sunarak, manavla ortaklık ve peşin ödeme üzerinden kâr elde etmek.",
+    "nasil_para_kazanir": "Her kasadan sabit bir komisyon (örnek: 100 TL satış fiyatından 20 TL net kâr) alınır; manavın paketleme ve taşıma masrafları girişimci tarafından karşılanır.",
+    "kime_satilir": "Sanayi ve ofis atölyelerinde çalışan vardiyalı işçilere ve yöneticilere, çay saati atıştırmalığı olarak.",
+    "baslangic_sermayesi": "5.000 - 12.000 TL",
+    "ilk_adim": "Bu hafta hedeflenen 10 atölyeyi ziyaret edip numune meyve kasasını bırakıp peşin abonelik sözleşmesi imzalat.",
+    "en_buyuk_risk": "Manavların paketleme ve taşıma maliyetlerini karşılayamaması ya da fiyatın çalışanların bütçesini aşması.",
+    "masanin_ortak_noktasi": "Üç taraf da lojistik ve maliyet sorumluluğunun netleşmesi gerektiğini kabul ediyor.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Pazar potansiyeli var ama maliyet ve ölçeklenebilirlik belirsiz.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Sanayi ve ofislerdeki küçük işletmelere, yerel manavlarla anlaşarak haftalık taze mevsim meyvesi kasası aboneliği satalım. Siparişleri ve ödemeleri telefondan yönetip, manavın hazırladığı hazır vitamin kasalarının teslimatından kutu başı kâr alacağız. İlk adımı bu hafta sanayideki on atölyeye numune meyve tabağı götürüp teklif vererek hemen atabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Gemini, bu modelde manavların lojistik ve paketleme maliyetini nasıl karşılayacaksınız? Abonelik fiyatı ne kadar ve birim kâr marjı ne kadar olacak, rakip marketlerin ücretsiz teslimat avantajı var; bunu nasıl aşacaksınız? Şu anki ekonomik sıkıntıda, fabrikadaki vardiyalı işçilerin bu hizmeti ek gelir olarak alması gerçekçi mi?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Marketlerin ücretsiz teslimatı havuç değil sopa, esnafın kasasında para yok. Sen o atölyeye gidip \"ben senin komisyonculuğunu yaparım\" de, meyveyi manav zaten satıyor. İlk hafta o on atölyeye numune götür, geri kalanı kendi telefonunla topla, kasa derdi başkalarının.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın, lüks sepet satmayacağız; atölyelerin zaten bisküviye harcadığı çay saati bütçesini toptan elma-mandalinaya yönlendireceğiz. Manava paketleme yükü yıkmadan, kasaları haftada iki gün vardiya çıkışında tek seferde dağıtıp ödemeyi peşin alacağız. Kasa başı net yüz lira kârla, sadece beş düzenli atölye bile haftalık iyi bir ek gelir bırakır.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Manavın paketleme ve taşıma masraflarını siz mi karşılayacaksınız, yoksa kâr marjını düşürecek ek bir ücret mi ekleyeceksiniz? 100 TL/hafta fiyatla bir kasada 30 TL net kâr sağlarsanız, beş atölye için haftada 150 TL gelir; bu, bir vardiyalı işçinin ek gelir ihtiyacını karşılamakta yeterli mi? Şu anki koşullarda, net kâr ve ölçeklenebilirlik belirsiz olduğu için yatırımı onaylamıyorum.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Kardeşim, beş atölye ile karnını doyuramazsın, on atölye bul ki asgari geçim olsun. Manava taşıma masrafını sen ödersin, aksi halde o da seni elemez. Bu hafta o on kapıyı çal, peşin para al, gerisi telefonda halledilir.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Esnaf ve yurttaşların katkısıyla 400 ton bitkisel atık yağ toplandı - Diyarbakır Büyükşehir Belediyesi",
+    "Kuyumcunun üzerine benzin döküp soymaya çalıştı. Esnaf kovaladı, sivil polis yakaladı - NTV Haber",
+    "Seyitgazi Müftülüğünden esnaf ziyareti - Diyanet Haber",
+    "EDİRNE’DEN KIRKLARELİ’NE ESNAF DAYANIŞMASI Edirne Demirciler ve Kaynakçılar Esnaf Odası Başkanı Mehmet Öz, Edirne Küçük Sanayi Sitesi Yönetim Kurulu Başkanı Göksel Akbaşak ve beraberindeki yönetim kurulu üyeleri, Kırklareli Madeni Eşyalar - Instagram",
+    "Esnaf yılbaşı alışverişi hareketliliğine odaklandı - Sözcü Gazetesi",
+    "Halkbank Hubrica Girişimcilik ve İnovasyon Merkezi açıldı - Habertürk",
+    "Koalay Sigorta’dan KOBİ’lere iş sürekliliğini koruyan poliçe çağrısı - Sigorta Medya",
+    "MHP'den TBMM'de esnaf ve işletmeler için 'borç düzenlemesi' çağrısı - Cumhuriyet",
+    "İzmir’de esnaf zorlanıyor: 11 ayda 7 bin 905 işletme kapandı - BirGün Gazetesi",
+    "2027'de uygulanacak e-ticaret cezaları belli oldu - Evrensel",
+    "Hakan Güldağ'dan 2027 uyarısı: KOBİ'ler vahşi bir ayıklanmayla karşı karşıya kalabilir - Ekonomim",
+    "Halkbank’tan girişimcilere yeni destek: HUBrica Girişimcilik ve İnovasyon Merkezi açıldı - Dünya Gazetesi"
+  ]
+}

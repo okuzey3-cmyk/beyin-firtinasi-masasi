@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-18",
+      "tur": "fikir",
+      "tarih": "2026-12-18",
+      "olusturma": "2026-12-18T13:28+03:00",
+      "baslik": "Ofis Meyve Kasası Aboneliği",
+      "tek_cumle": "Küçük işletmelere haftalık taze meyve kasası sunarak, manavla ortaklık ve peşin ödeme üzerinden kâr elde etmek.",
+      "gerceklik_puani": 5,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-17",
       "tur": "fikir",
       "tarih": "2026-12-17",
@@ -275,5 +285,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-17T13:54+03:00"
+  "guncelleme": "2026-12-18T13:28+03:00"
 }
