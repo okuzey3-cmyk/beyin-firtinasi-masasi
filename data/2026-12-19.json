@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-19",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-19",
+  "olusturma": "2026-12-19T12:58+03:00",
+  "karar": {
+    "baslik": "Mobil Bıçak Bileme Hizmeti",
+    "tek_cumle": "Mahalledeki lokanta, dönerci ve kasaplara kapıda bıçak bileme ve yedek bıçak temini hizmeti sunmak.",
+    "nasil_para_kazanir": "Bıçak başına sabit ücret ve aylık abonelik modeliyle gelir elde edilir.",
+    "kime_satilir": "Küçük ölçekli gıda işletmeleri ve kasaplar, hızlı ve garantili bıçak keskinliği isteyenler.",
+    "baslangic_sermayesi": "20.000 - 25.000 TL",
+    "ilk_adim": "Taşınabilir bıçak bileme cihazını kiralayarak pilot bir hafta için 5-10 işletmeye hizmet vermek.",
+    "en_buyuk_risk": "Düşük kar marjı ve lojistik/tedarik zinciri maliyetlerinin beklenenden yüksek olması.",
+    "masanin_ortak_noktasii": "Üç taraf da düşük marj ve operasyonel zorlukların risk oluşturduğunu kabul ediyor.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Pazar potansiyeli var ama maliyet ve kârlılık belirsizliği yüksek.",
+    "karar": "Uzak dur",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Mahalledeki lokanta, dönerci ve kasaplara kapıda mobil bıçak bileme hizmeti sunalım. Taşınabilir profesyonel bir bileme cihazıyla vardiya çıkışında dükkanları gezip kör bıçakları dakikalar içinde keskinleştirebiliriz. Bıçak başına sabit ücret alarak esnafı haftalık düzenli bir abonelik döngüsüne bağlayıp hemen nakit kazanırız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bıçak bileme hizmeti mantıklı ama birkaç soruya cevap lazım:  \n- Müşteriyi kazanmak için ne kadar ücret talep edeceksiniz, ve bu fiyatı rakip (ör. esnafın kendi bıçak taşlaması) ne kadar zorlayacak?  \n- Cihazın alım‑kira maliyeti ne, başlangıç sermayeniz 25 000 TL içinde mi kalacak?  \n- İşçiyi vardiya sonlarında tek tek dolaştırmak zaman‑verimli mi, bir gün içinde kaç dükkan hizmet verilebilir, ve bu kârlılığı nasıl ölçüyorsunuz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Bıçak bileme işinde sabit 30 TL/adet alırsak, bir gün 20 dükkanla 600 TL toplarız; cihazı 15 000 TL’ye kiralayıp 10 000 TL bakımda tutarız, kalan para işçi ücretine ve yakıta yeter. Rakipler genelde kendi taşlar; keskinlik garantisi ve hızlı gelmek fark yaratır. Abonelikle aylık 3 000 TL’ye sabit gelir sağlarsak, sermaye 25 k altında döner.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": true
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Günde yirmi dükkan gezmek vardiya çıkışında yorar, onun yerine emanet bıçak verip körleri topladığımız bir döngü kuralım. On beş bin liraya taşınabilir zımparayı alıp evde biler, ertesi gün hazır teslim ederiz. Dönerciye işini aksatmayacak yedek bıçak garantisi verirsek esnaf bunu hemen kabul eder.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde cihaz maliyeti 15 000 TL, bakım 10 000 TL, ama yedek bıçak stoğu ve lojistik (toplama‑teslim) ek 5‑7 bin TL tutar; 25 000 TL sınırını aşmaz. Ancak her bıçak için 30 TL alırsak, haftada 100 bıçak (≈3 000 TL) elde ederiz; sabit giderleri karşılamak ve kar bırakmak zor, çünkü işçi saatlik ücreti ve yakıt da eklenir. Sonuç: düşük marj ve yüksek operasyonel karmaşıklık nedeniyle yatırım riskli, başka bir hizmet daha kârlı olabilir.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Evet, düşük marj ve lojistik sorunları büyük risk. Bıçak bileme yerine, lokanta ve kasapların sıkça ihtiyacı olan fırın/ocak bakımını (temizlik, ısı kontrolü) mobil hizmete dönüştürmek, ekipman maliyeti düşük, talep sabit ve kâr daha net olur. Bu yöne yönelmek daha mantıklı.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": true
+    }
+  ],
+  "gundem": [
+    "Esnaf ve yurttaşların katkısıyla 400 ton bitkisel atık yağ toplandı - Diyarbakır Büyükşehir Belediyesi",
+    "Resmi Gazete'de yayımlandı: 2027'de uygulanacak e-ticaret cezaları açıklandı - Cumhuriyet",
+    "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi’ni Açtı - Fintechtime",
+    "Esnaf Sayısı 2,27 Milyonu Geçti - Alomaliye",
+    "Kuyumcunun üzerine benzin döküp soymaya çalıştı. Esnaf kovaladı, sivil polis yakaladı - NTV Haber",
+    "EDİRNE’DEN KIRKLARELİ’NE ESNAF DAYANIŞMASI Edirne Demirciler ve Kaynakçılar Esnaf Odası Başkanı Mehmet Öz, Edirne Küçük Sanayi Sitesi Yönetim Kurulu Başkanı Göksel Akbaşak ve beraberindeki yönetim kurulu üyeleri, Kırklareli Madeni Eşyalar - Instagram",
+    "Esnaf yılbaşı alışverişi hareketliliğine odaklandı - Sözcü Gazetesi",
+    "Halkbank Hubrica Girişimcilik ve İnovasyon Merkezi açıldı - Habertürk",
+    "İzmir’de esnaf zorlanıyor: 11 ayda 7 bin 905 işletme kapandı - BirGün Gazetesi",
+    "KADEM'in 10. İnovasyonda Kadın Girişimcilik Kampı'nda ödüller sahiplerini buldu - Uzmanpara",
+    "KADEM'in uluslararası kadın girişimcilik kampında ödüller sahiplerini buldu - Hürriyet",
+    "Girişimcilik ve İş Demografisi - 2025 - Veri Portalı - TÜİK"
+  ]
+}
