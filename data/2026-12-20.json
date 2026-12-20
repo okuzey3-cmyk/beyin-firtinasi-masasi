@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-20",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-20",
+  "olusturma": "2026-12-20T13:01+03:00",
+  "karar": {
+    "baslik": "Kağıt Deneme Aboneliği",
+    "tek_cumle": "Haftalık/aylık kağıt deneme sınavlarını velilere elden dağıtıp sabit abonelik ücreti almak.",
+    "nasil_para_kazanir": "Abonelik ücreti üzerinden sabit gelir elde edilir, dağıtım komisyonu ve kâr marjı ile.",
+    "kime_satilir": "LGS ve YKS hazırlık sürecindeki 9‑12. sınıf öğrencilerin velileri.",
+    "baslangic_sermayesi": "3.000 - 8.000 TL",
+    "ilk_adim": "Mahallede bir çay ocağıyla anlaşma yapıp ilk 5 veliyi toplu deneme oturumuna davet et.",
+    "en_buyuk_risk": "Kağıt basım ve lojistik maliyetlerinin yüksek olması ve dijital tercihe karşı düşük talep.",
+    "masanin_ortak_noktasi": "Kağıt denemenin hâlâ bir talep olduğu ve dağıtımın maliyetli olduğu konusunda hemfikirler.",
+    "gerceklik_puani": 4,
+    "puan_gerekcesi": "Maliyet ve pazar trendi düşük ölçeklenebilirlik gösteriyor.",
+    "karar": "Uzak dur",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "LGS ve YKS'ye hazırlanan öğrenciler için evde haftalık deneme sınavı aboneliği başlatalım. Toptancıdan indirimli aldığımız kurumsal denemeleri optik formuyla her hafta velilerin kapısına bırakıp aylık sabit ücret alacağız. Bu hafta çevremizdeki son sınıf velilerine ulaşıp ilk beş öğrenciyle hemen başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde deneme kağıtlarını basıp dağıtmak maliyet ve lojistik açıdan ne kadar tutar, özellikle haftalık 5 öğrenciyle başlarken? Kurumsal sınav sağlayıcılarından alacağımız indirim oranı ne kadar, kâr marjı neye dayanıyor? Velilerin evde kağıt alımına karşı dijital tercihleri nasıl aşacağız?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Kağıt basıp dağıtmak bu pahalı dönemde zehir. Veliler zaten telefona baktı, kargo bedeli de seni ezer. Dijital ortamda yap, kağıdı tamamen ele.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısınız, kargo maliyeti işi batırır ama sınavlar hala kağıt üzerinde yapılıyor ve veliler çocukların ekrandan uzaklaşmasını istiyor. Dağıtımı haftalık değil, ayda bir kez mahalleye elden toplu teslim ederek çözeriz. Basımla da uğraşmayıp kırtasiyelerin elindeki hazır kurumsal fazla denemeleri komisyonla satarak sermayesiz başlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu planda, ayda bir toplu dağıtımın lojistik maliyeti hâlâ 5‑10 TL/kg civarında; 20 kg kağıt için 200 TL, kârı çok dar. Kurumsal indirim %30‑40 olsa bile, basım ve taşıma gideri %60‑70 kârı eritebilir. Dijital geçişi tamamen reddetmek, pazarın %70’inin online tercihine karşı büyük risk; bu yüzden bu modeli ölçeklendirmek zor görünüyor.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Kağıt masrafı gerçekten iğne ucu kârgelir ama velinin o \"eğitim\" istediği gerçek. Çözüm basit: Mahalledeki bir çay ocağıyla anlaş, öğrenciler oraya gelip çay içerek deneme yapsın.\n\nSana kira yok, lojistik yok. Sadece soru çözümlerini WhattApp'tan atarsın, kafede toplu yapılırsın.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Başkan Büyükkılıç’tan Esnaf ve Vatandaşla Gönül Mesaisi - Kayseri Büyükşehir Belediyesi",
+    "Resmi Gazete'de yayımlandı: 2027'de uygulanacak e-ticaret cezaları açıklandı - Cumhuriyet",
+    "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi açıldı - Bloomberght",
+    "KADEM'in 10. İnovasyonda Kadın Girişimcilik Kampı'nda ödüller sahiplerini buldu - Anadolu Ajansı",
+    "Esnaf Sayısı 2,27 Milyonu Geçti - Alomaliye",
+    "Kuyumcunun üzerine benzin döküp soymaya çalıştı. Esnaf kovaladı, sivil polis yakaladı - NTV Haber",
+    "EDİRNE’DEN KIRKLARELİ’NE ESNAF DAYANIŞMASI Edirne Demirciler ve Kaynakçılar Esnaf Odası Başkanı Mehmet Öz, Edirne Küçük Sanayi Sitesi Yönetim Kurulu Başkanı Göksel Akbaşak ve beraberindeki yönetim kurulu üyeleri, Kırklareli Madeni Eşyalar - Instagram",
+    "Esnaf yılbaşı alışverişi hareketliliğine odaklandı - Sözcü Gazetesi",
+    "İzmir’de esnaf zorlanıyor: 11 ayda 7 bin 905 işletme kapandı - BirGün Gazetesi",
+    "KADEM'in uluslararası kadın girişimcilik kampında ödüller sahiplerini buldu - Hürriyet",
+    "DEM Parti’den 2027 bütçesine tepki: Bölgesel eşitsizlik derinleşiyor, üretici ve esnaf yok sayılıyor - Evrensel",
+    "Girişimcilik ve İş Demografisi - 2025 - Veri Portalı - TÜİK"
+  ]
+}
