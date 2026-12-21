@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-21",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-21",
+  "olusturma": "2026-12-21T14:42+03:00",
+  "karar": {
+    "baslik": "Evcil Hayvan Kafesi Kiralama",
+    "tek_cumle": "IATA onaylı evcil hayvan taşıma kafeslerini depozitolu ya da peşin satış-iade modeliyle kiralayarak seyahat eden sahiplerine hizmet sunmak.",
+    "nasil_para_kazanir": "Kafes satış fiyatının %30‑%40'ını iade kesintisi olarak tutar ve temizlik ortaklığı üzerinden komisyon alınır.",
+    "kime_satilir": "Yıllık bir kez uçak ya da otobüsle seyahat eden, evcil hayvan taşıma ihtiyacı olan orta‑gelirli bireyler.",
+    "baslangic_sermayesi": "5.000 - 12.000 TL",
+    "ilk_adim": "İlk iki IATA onaylı kafesi temin edip, bir veteriner kliniğiyle temizlik anlaşması yap ve 5‑10 potansiyel müşteriyle deneme satış‑iade sürecini başlat.",
+    "en_buyuk_risk": "Kafes hasarı ve temizlik maliyetlerinin tahmin edilenden yüksek çıkması.",
+    "masanin_ortak_noktasi": "Temizlik ve hasar riskinin önceden bir mekanizma ile kontrol altına alınması gerekir.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Pazar büyüklüğü var ama ölçeklenebilirlik ve maliyet kontrolü belirsiz.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Uçakla veya şehirlerarası seyahat edenler için IATA onaylı evcil hayvan taşıma kafesi kiralayabiliriz. İnsanlar senede bir kez kullanacakları bu pahalı ve hantal kafesleri satın almak yerine depozitolu olarak bizden kiralarlar. Başlangıçta iki üç kafes alıp veterinerler ve ilan siteleri üzerinden günlük kiralama geliri sağlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kafes kiralama mantıklı, ama depozito ve temizlik maliyetleri ne kadar? İki üç kafesle aylık cirosu ne kadar olacak, sabit giderleri karşılayabilecek mi? Rekabetçi fiyat ve talep analizi yapmadan, yatırım riskini nasıl azaltacağız?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Kardeşim ben de pazar tezgahında gördüm ki kiralama derken insanın kafası karışır. Sen o kafesi temizle, dezenfekte et, hasar telafisini düşün; eline kuru bir kâğıt para geçer. Bu işte peşin para almak var, kiracıya emanetsiz çalışmak yok, riski baştan kapat.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın esnaf abim, temizlik ve hasar riskini çözmek için modeli garantili geri alıma çevirelim. Müşteriye kafesi sıfır fiyatına peşin satarız; seyahat dönüşü temiz getirirse parasının yüzde yetmişini iade ederiz, getirmezse zaten kârla satmış oluruz. Böylece hem peşin para hemen kasaya girer hem de temizlik derdi tamamen biter.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Teminat ve iade modeliniz temizlik maliyetini ortadan kaldırsa da, en az 5‑10 kafesle ölçeklenebilir cirosuz kalır; temizlik ve hasar riskini hâlâ taşımak zorundasınız. Depozitosuz satışla nakit akışı artar, ama geri ödeme ve stok devir hızı belirsiz. Bu modeli, sabit bir kiralama ücretiyle ve temizlik ortaklığıyla test etmeden yatırım yapmam.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Oğlum, peşin para al da geri öde iade etme; kafesi direkt komisyonla sat, masrafı kes. İlk müşteriyi köpek yürüyüşçülerinden bul, telefonla anlaş yap.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "KOSGEB’DEN KOBİ’LERİN YEŞİL DÖNÜŞÜMÜNE 3 MİLYAR TL’LİK DESTEK - Kosgeb",
+    "Başkan Büyükkılıç’tan Esnaf ve Vatandaşla Gönül Mesaisi - Kayseri Büyükşehir Belediyesi",
+    "Mısır ile yeni iş birliği fırsatları ele alındı - TOBB - Türkiye Odalar ve Borsalar Birliği",
+    "Resmi Gazete'de yayımlandı: 2027'de uygulanacak e-ticaret cezaları açıklandı - Cumhuriyet",
+    "Halkbank HUBrica Girişimcilik ve İnovasyon Merkezi açıldı - Bloomberght",
+    "Esnaf Sayısı 2,27 Milyonu Geçti - Alomaliye",
+    "Kuyumcunun üzerine benzin döküp soymaya çalıştı. Esnaf kovaladı, sivil polis yakaladı - NTV Haber",
+    "ŞAHİN: ESNAF MAĞDUR OLMAYACAK - Gaziantep Büyükşehir Belediyesi",
+    "Hasır:\"Esnaf olmak yalnızca mal alıp satmak değildir\" Edirne Pazarcılar, Manavlar ve Seyyar Satıcılar Odası Başkanı Şeref Hasır, esnafın yaşadığı ekonomik sıkıntılara dikkat çekerek “Esnaf Aranıyor” başlıklı bir açıklama yayımladı. Hasır, artan işletme maliyetle - Instagram",
+    "Gür - Sel Turizm'den 2 milyar TL'lik yeni iş anlaşması - Foreks.com",
+    "KADEM'in uluslararası kadın girişimcilik kampında ödüller sahiplerini buldu - Hürriyet",
+    "KADEM'in 10. İnovasyonda Kadın Girişimcilik Kampı'nda ödüller sahiplerini buldu - Uzmanpara"
+  ]
+}
