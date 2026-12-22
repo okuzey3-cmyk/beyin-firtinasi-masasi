@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-22",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-22",
+  "olusturma": "2026-12-22T14:21+03:00",
+  "karar": {
+    "baslik": "Yaşlı Kontrol ve Destek Aboneliği",
+    "tek_cumle": "Şehir dışındaki çocukların, anne babalarına telefonla kontrol ve haftalık fiziksel ziyaret hizmeti sunan abonelik modeli.",
+    "nasil_para_kazanir": "Aylık abonelik ücreti alınır; ek hizmetler (pazar, eczane alışverişi) için ekstra ücretlendirme yapılabilir.",
+    "kime_satilir": "Büyükşehirde yaşayan, memleketteki yaşlı ebeveynlerine düzenli destek isteyen yetişkin çocuklar.",
+    "baslangic_sermayesi": "3.000 - 8.000 TL",
+    "ilk_adim": "Mahallede 3 potansiyel aileyle görüşerek pilot paketini tanıt ve hizmet sözleşmesi imzala.",
+    "en_buyuk_risk": "Yasal sorumluluk ve beklenmeyen operasyon maliyetleri.",
+    "masanin_ortak_noktasi": "Hizmetin fiziksel ziyaretle değerinin artırılması gerektiği konusunda ortak görüş var.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Talep var ama maliyet, yasal ve ölçeklenebilirlik riskleri yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Şehir dışında yaşayıp memleketteki yalnız anne babasını merak eden evlatlara 'sabah kontrol' aboneliği başlatalım. Her gün yaşlıyı telefonla arayıp halini hatırını soruyor, ilacını hatırlatıyor ve durumunu anında çocuğuna WhatsApp'tan raporluyoruz. Sıfır sermayeyle bu hafta başlayabileceğimiz bu işte, ailelerden aylık düzenli abonelik ücreti alarak kazanacağız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde kim ödeyecek, ne kadar? Kaç aileye ulaşabileceğimiz ve telefonla sürekli arama maliyetini nasıl karşılayacağız? Rekabetçi bir hizmet var mı, şimdi neden bu ihtiyacı karşılamamız gerekiyor?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Telefonla arayıp \"neredesin\" demek esnafın telefonla bakkal açması gibi verimsiz. Bir yaşlıyı sadece kontrol etmeye götürenin eli kolları bağlanır. Gerçek para, o yaşlının yanına gidip temel işlerini halleden kimsede.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Qwen haklı, değeri büyütelim: Pakete haftalık bir fiziksel ziyaret ekleriz; pazarını, eczane işini görüp evlat adına halini hatırını sorarız. Büyükşehirde yaşayan bir çocuk, memleketteki anne babasının bu temel işleri için aylık 2.000 lirayı seve seve öder. Boş günümüzde 5-10 aileyle bile başlasak harika bir ek gelir olur.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Aylık 2.000 TL’lik paket, 5 ailede 10.000 TL gelir getirir; ama arama, ulaşım, ilaç takibi ve sigorta sorumluluğu ek masraflar yaratır, kâr marjı belirsiz. Rakip evde bakım hizmetleri zaten var, onlar daha kapsamlı ve yasal korumalı. Şu an bu modeli ölçeklendirmek riskli, önce maliyet‑gelir analizi ve yasal sorumlulukları netleştirmeden yatırım yapmam.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Merak etme, evde bakım firmaları ağır ve pahalı. Ben esnafım, çarşıda güveni kazanırım; 2.000 TL değil, 1.500 TL’ye başlarım. İlk haftada mahallede 3 aile bulursan, nakit akışın döner.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "KOSGEB’DEN KOBİ’LERİN YEŞİL DÖNÜŞÜMÜNE 3 MİLYAR TL’LİK DESTEK - Kosgeb",
+    "Mısır ile yeni iş birliği fırsatları ele alındı - TOBB - Türkiye Odalar ve Borsalar Birliği",
+    "Başkan Büyükkılıç’tan Esnaf ve Vatandaşla Gönül Mesaisi - Kayseri Büyükşehir Belediyesi",
+    "ALANYA, TÜRK DÜNYASI İLE YENİ İŞ BİRLİKLERİNE HAZIRLANIYOR - Alanya Belediyesi",
+    "Gümüşhane’de Koruyucu Aile Hizmet Modeli İçin Esnaf Ziyaretleriyle Farkındalık Çalışması - Aile ve Sosyal Hizmetler Bakanlığı",
+    "Ali Öztunç: “Deprem bölgesindeki KOBİ’ler için teşvik affı getirilmelidir” - Anka Haber",
+    "ŞAHİN: ESNAF MAĞDUR OLMAYACAK - Gaziantep Büyükşehir Belediyesi",
+    "Kasım kampanyaları e-ticaret lojistiğine ivme kazandırdı - Ekonomim",
+    "Hasır:\"Esnaf olmak yalnızca mal alıp satmak değildir\" Edirne Pazarcılar, Manavlar ve Seyyar Satıcılar Odası Başkanı Şeref Hasır, esnafın yaşadığı ekonomik sıkıntılara dikkat çekerek “Esnaf Aranıyor” başlıklı bir açıklama yayımladı. Hasır, artan işletme maliyetle - Instagram",
+    "Gür - Sel Turizm'den 2 milyar TL'lik yeni iş anlaşması - Foreks.com",
+    "Girişimcilik ve İş Demografisi - 2025 - Veri Portalı - TÜİK",
+    "Esnaf isyan etti: Pazarda tezgah açmanın bedeli 10 bin lira - BirGün Gazetesi"
+  ]
+}
