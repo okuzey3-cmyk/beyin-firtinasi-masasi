@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-23",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-23",
+  "olusturma": "2026-12-23T14:22+03:00",
+  "karar": {
+    "baslik": "Randevu Takip ve Hatırlatma Aboneliği",
+    "tek_cumle": "Kuaför ve klinik gibi randevu bazlı işletmelere WhatsApp üzerinden otomatik hatırlatma ve iptal takibi hizmeti sunarak aylık sabit ücret alınır.",
+    "nasil_para_kazanir": "İşletmelerden aylık sabit abonelik ücreti ve yüksek değerli randevu kurtarmalarından komisyon alınır.",
+    "kime_satilir": "Randevu iptallerinin gelir kaybına yol açtığı, küçük ölçekli güzellik salonları ve klinik gibi yerel hizmet sağlayıcıları.",
+    "baslangic_sermayesi": "3.000 - 8.000 TL",
+    "ilk_adim": "Mahalledeki 2‑3 kuaför ve klinikle yüz yüze görüşerek ücretsiz bir haftalık deneme anlaşması imzalanır.",
+    "en_buyuk_risk": "İşletmelerin mevcut hatırlatma sistemlerini tercih etmesi ve ek bir hizmete ödeme yapmaya isteksiz olması.",
+    "masanin_ortak_noktasi": "Hizmetin ücretsiz deneme dönemiyle kanıtlanması ve yüz yüze temasın kritik olduğu konusunda herkes aynı fikirde.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Pazar ihtiyacı var ancak fiyat ve dönüşüm riski yüksek.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Randevulu çalışan kuaför ve kliniklerin son dakika iptallerini önlemek için telefondan uzaktan randevu teyit ve takip asistanlığı yapabiliriz. Vardiya boşluklarında işletmeler adına WhatsApp üzerinden hatırlatmaları yönetip işletme başına aylık sabit abonelik ücreti alırız. Sıfır maliyetle bu hafta mahalledeki birkaç güzellik salonuyla görüşüp hemen başlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde işletmeler ne kadar abonelik ödeyecek, sizin net kâr marjınız ne olacak? Randevu iptallerini azaltmak gerçekten bir ihtiyaç mı, yoksa zaten pek çok yer kendi hatırlatmalarını yapıyor mu? İlk müşteriyi bu hafta nasıl garantileyeceksiniz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Kardeşim, küçük esnafın kafası zaten dolu, ona ekstra fatura kesmek zor. Ben bunu tedarik giderindeki küçük bir indirimle karşılıkla bağlar, ilk ayı deneme ücretsiz yaparım. Bürona gidip dükkân sahibinin elini sıkıp sözleşmeyi imzalatırsan, o ilk müşteri sende.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Kesinlikle haklısın, yüz yüze temas şart. İlk hafta ücretsiz deneme sunup kurtardığımız bir iki randevuyla sistemin faydasını kanıtlarız; sonra da aylık 1.500 TL gibi esnafı yormayacak bir ücrete bağlarız. Kurtulan tek bir işlem bile bu parayı çıkartır, yarın mahalledeki kuaförlerle bizzat görüşmeye gidiyorum.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Aylık 1.500 TL ne kadar gerçekçi? Birkaç iptali kurtarmak bu rakamı karşılayabilir mi, yoksa hâlâ mevcut hatırlatma sistemleriyle mi rekabet ediyoruz? İlk ücretsiz deneme sonunda dönüşüm oranını nasıl ölçüp, kesin müşteri taahhüdü almayı planlıyorsunuz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Başlangıçta 1.500 TL ağır kalır, ancak mahallecinin yüzüne bakınca güven verir. İlk ayı bedava yapıp ikinci ayda 750 TL'den başla, işlem başına komisyonla büyüt. Müşteri kurtarılan her randevunun fotoğrafını çekip göster, somut kanıt para keser.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Mısır ile yeni iş birliği fırsatları ele alındı - TOBB - Türkiye Odalar ve Borsalar Birliği",
+    "Gümüşhane’de Koruyucu Aile Hizmet Modeli İçin Esnaf Ziyaretleriyle Farkındalık Çalışması - Aile ve Sosyal Hizmetler Bakanlığı",
+    "ALANYA, TÜRK DÜNYASI İLE YENİ İŞ BİRLİKLERİNE HAZIRLANIYOR - Alanya Belediyesi",
+    "Ali Öztunç: “Deprem bölgesindeki KOBİ’ler için teşvik affı getirilmelidir” - Anka Haber",
+    "KOBİ’lere internetle birlikte güvenlik ve depolama hizmeti - Sabah",
+    "IRA-SME 39. Çağrısı Başvuruya Açıldı - TÜBİTAK",
+    "Gür - Sel Turizm'den 2 milyar TL'lik yeni iş anlaşması - Foreks.com",
+    "Hasır:\"Esnaf olmak yalnızca mal alıp satmak değildir\" Edirne Pazarcılar, Manavlar ve Seyyar Satıcılar Odası Başkanı Şeref Hasır, esnafın yaşadığı ekonomik sıkıntılara dikkat çekerek “Esnaf Aranıyor” başlıklı bir açıklama yayımladı. Hasır, artan işletme maliyetle - Instagram",
+    "Bağ-Kur primlerine zam geldi! Esnaf 2027 yılında aylık ne kadar ödeyecek? - Haberton",
+    "Kasım kampanyaları e-ticaret lojistiğine ivme kazandırdı - Ekonomim",
+    "7. E-Ticaret Zirvesi, “The Future of E-Commerce: AI, Trust & Customer Experience” temasıyla düzenleniyor - BirGün Gazetesi",
+    "Akbank'tan KOBİ'lerin nakit akışına uygun finansman çözümleri - Anadolu Ajansı"
+  ]
+}
