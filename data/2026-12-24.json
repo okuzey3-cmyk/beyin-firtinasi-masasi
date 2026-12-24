@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-24",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-24",
+  "olusturma": "2026-12-24T14:22+03:00",
+  "karar": {
+    "baslik": "Balmumu Pamuk Saklama Bezleri",
+    "tek_cumle": "Doğal balmumu ve pamukla yapılan nefes alabilen, yıkanabilir saklama bezleri üretip yerel gıda satıcılarına satmak.",
+    "nasil_para_kazanir": "Ürünleri set halinde perakende fiyatla satıp, tekrar alımlarla ve toplu siparişlerle kar elde edilir.",
+    "kime_satilir": "Yerel peynirciler, butik ekmekçiler ve organik pazar satıcıları.",
+    "baslangic_sermayesi": "4.000 - 9.000 TL",
+    "ilk_adim": "Yerel arıcılarla balmumu temini ve üç deneme seti üretip bir mahalle peynircisine ücretsiz deneme olarak sunmak.",
+    "en_buyuk_risk": "Maliyet ve fiyat farkının niş müşteri kitlesi tarafından karşılanmaması.",
+    "masanin_ortak_noktasi": "Üç taraf da ürünün maliyetinin düşük olabileceği ve deneme aşamasının öncelikli olduğu konusunda hemfikir.",
+    "gerceklik_puani": 6,
+    "puan_gerekcesi": "Maliyet belirsizliği ve fiyat rekabeti yüksek, ancak düşük sermaye ile deneme yapılabilir.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Yerel arıcılardan balmumu alıp pamuklu kumaşlarla fırınlayarak yıkanabilir, doğal gıda saklama kumaşları üretebiliriz. Streç filme sağlıklı alternatif olan bu bezleri yerel şarküterilere, organik pazarlara ve çevremize set halinde satarız. Düşük maliyetli malzemelerle ilk deneme paketlerini bu hafta sonu mutfakta hemen çıkarabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Balmumu‑pamuk bezlerini üretmek için hammadde temini, yıkama ve sterilizasyon maliyetleri net mi, ve bu süreç bir vardiyalı işçi için haftada kaç saatlik ek iş olur? İlk deneme seti için 10 000 TL’den az bir bütçe yeterli mi, yoksa başlangıçta nakit akışını zorlayacak ek giderler var mı? Rakip olarak marketlerde satılan silikon kapaklı saklama torbaları ve mevcut temizlik hizmetleri nasıl bir tehdit oluşturur?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Arkadaşım, silikon torba markette 50 liraya dururken senin kumaşını 500 liraya satamazsın. Abartılı bir iş, küçük işletme bu kâğıt dertleriyle boğuşur. Bu hafta bırak, pratik bir şey bulalım.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Beş yüz liraya değil abi, maliyeti kırk lirayı geçmeyen üçlü seti yüz elli liraya satacağız; silikon peyniri terletir, balmumu ise nefes aldırıp küflenmeyi önler. Hedefimiz süpermarket değil, yöresel peynirciler ve butik ekmekçilerin kasaları. Vardiya çıkışı ütüyle akşam bir saatte yirmi paket çıkar, beş bin lira sermaye yeter.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Balmumu‑pamuk setinin maliyeti hâlâ belirsiz; hammadde tedariki, sterilizasyon ve paketleme için net bir bütçe hesabı görmeden 10 000 TL’den az bir sermaye iddiası riskli. Silikon torbalar 50 TL’ye satılıyor, sizin 150 TL’lik fiyatınızın farkını sadece çok niş bir kitle kapatabilir. Bu hafta içinde net maliyet tablosu ve pazar araştırması olmadan ilerlemeyi öneremiyorum.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi silikonla kumaş aynı kefeye konmaz, biri plastiğin kokusunu verir diğeri nefes alır. Bütçe kısmı da abartılı, üç beş kumaşla balmumu alıp evde denemenin maliyeti az. İlk on satışı yapmadan büyük düşünme, önce mahalledeki peynirciye götür.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu - Bloomberght",
+    "ALANYA, TÜRK DÜNYASI İLE YENİ İŞ BİRLİKLERİNE HAZIRLANIYOR - Alanya Belediyesi",
+    "KOBİ'ler 2025'te ihracatın yüzde 33,8'ini, ithalatın yüzde 18,8'ini yaptı - Anadolu Ajansı",
+    "TÜİK açıkladı: Türkiye'deki işletmelerin yüzde 99,7'si KOBİ - Foreks.com",
+    "IRA-SME 39. Çağrısı Başvuruya Açıldı - TÜBİTAK",
+    "TÜİK KOBİ istatistiklerini açıkladı: İşletmelerin yüzde 99,7'sini oluşturuyorlar - Cumhuriyet",
+    "Türkiye ekonomisinde KOBİ'lerin payı açıklandı - Ekonomim",
+    "KOBİ’lere internetle birlikte güvenlik ve depolama hizmeti - Sabah",
+    "Girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu, ihracat 90 milyar dolara çıktı - Forbes Türkiye",
+    "KOBİ'lerin istihdamdaki ağırlığı belli oldu! Her 10 çalışandan 7'si burada - Dünya Gazetesi",
+    "KOBİ'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı - CNN Türk",
+    "TÜİK KOBİ istatistiklerini açıkladı - Antalya Ekspres"
+  ]
+}
