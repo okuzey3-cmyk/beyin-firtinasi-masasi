@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-25",
+      "tur": "fikir",
+      "tarih": "2026-12-25",
+      "olusturma": "2026-12-25T14:27+03:00",
+      "baslik": "Balkon Bahçesi Kutu",
+      "tek_cumle": "Şehir sakinlerine hafif Hindistan cevizi torfu içinde ata tohumu ve organik toprak sunan hazır bahçe kutusu.",
+      "gerceklik_puani": 4,
+      "karar": "Uzak dur"
+    },
+    {
       "id": "2026-12-24",
       "tur": "fikir",
       "tarih": "2026-12-24",
@@ -345,5 +355,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-24T14:22+03:00"
+  "guncelleme": "2026-12-25T14:27+03:00"
 }

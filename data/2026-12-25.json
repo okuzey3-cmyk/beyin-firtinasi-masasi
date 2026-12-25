@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-25",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-25",
+  "olusturma": "2026-12-25T14:27+03:00",
+  "karar": {
+    "baslik": "Balkon Bahçesi Kutu",
+    "tek_cumle": "Şehir sakinlerine hafif Hindistan cevizi torfu içinde ata tohumu ve organik toprak sunan hazır bahçe kutusu.",
+    "nasil_para_kazanir": "Ürün satış fiyatı üzerinden kâr marjı sağlanır, düşük kargo maliyetiyle net kar artırılır.",
+    "kime_satilir": "Kendi balkonunda sebze yetiştirmek isteyen şehirli hobi bahçıvanları.",
+    "baslangic_sermayesi": "2.000 - 5.000 TL",
+    "ilk_adim": "Yerel seralardan toptan tohum ve hafif torf temin edilip, bir ön sipariş kampanyası için 2-3 kişilik bir ekip oluşturulmalı.",
+    "en_buyuk_risk": "Kargo maliyetinin hâlâ kârı eritecek düzeyde kalması ve talebin düşük olması.",
+    "masanin_ortak_noktasi": "Ürünün ağırlığının ve kargo maliyetinin kârlılığı tehdit ettiği ortak görüş.",
+    "gerceklik_puani": 4,
+    "puan_gerekcesi": "Maliyet ve pazar belirsizliği yüksek, kâr marjı şüpheli.",
+    "karar": "Uzak dur",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Balkonunda sebzesini yetiştirmek isteyen şehirliler için mevsime uygun fide, organik toprak ve besini tek bir hazır kutuda toplayıp satabiliriz. Yerel seralardan toptan uygun fiyata temin edip sipariş geldikçe paketleyerek doğrudan müşteriye kargolarız. Sıfıra yakın sermayeyle bu hafta başlayabileceğimiz, paket başına net kâr bırakan çok pratik bir model.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde tohum ve toprak maliyeti ne kadar, kâr marjı yüzde kaç? Rakipler aynı kutuyu sunuyor mu, özellikle yerel marketlerin organik reyonları? İlk siparişleri nasıl alacağız, reklam için ne kadar bütçe ayıracaksınız?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Marketlerin reyonunda bu kutu yok, ama ürün aynı. Kargo masrafı kârını yiyor, toprak ağır. Sokakta satıcının elinde su içip bakan müşteri yok.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın, bu yüzden ağır toprak yerine suyla şişen hafif Hindistan cevizi torfu koyarız, paket 400 gramı geçmez. Fide yerine ata tohumu ekleyip kargo maliyetini neredeyse sıfıra indiririz. Reklamsız, sadece yerel anne ve bahçe gruplarından ön sipariş toplayarak bu hafta sonu dağıtıma çıkarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kargo maliyetini %90 azaltmak mümkün mü, ama hafif torf ve ata tohumu hâlâ ne kadar tutuyor, net kâr %20’nin altına düşer mi? Ön siparişleri toplamak için kaç kişi ve ne kadar zaman harcayacaksınız? Eğer bu sorulara kesin, sayısal yanıt veremezseniz yatırımım yok.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Bu işin aslını bil, tohumu toptan alıp satmak kâr getirmez. Kargo masrafı kârını yer, müşteri kargoyu beklemez. Bırak bu işi, gerçek bahçe işçiliğinde emek satarak devam et.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Derin Bilişim Çağrı E Ticaret Ltd. Şti. - KVKK",
+    "KOBİ'ler 2025'te ihracatın yüzde 33,8'ini, ithalatın yüzde 18,8'ini yaptı - Anadolu Ajansı",
+    "Esnaf ve Sanatkârlar Odaları Birliği temsilcileri, Safranbolu Belediye Başkanı Mimar Elif Köse'yi ziyaret etti - Safranbolu Belediyesi",
+    "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu - Bloomberght",
+    "Garanti BBVA ve Girişimcilik Vakfı’ndan Kadın Teknoloji Girişimcilerine Özel Program - Fintechtime",
+    "TÜİK açıkladı: Türkiye'deki işletmelerin yüzde 99,7'si KOBİ - Foreks.com",
+    "Markadan Sürdürülebilirliğe: Moda, Girişimcilik ve Kadın Emeği - İstanbul Nişantaşı Üniversitesi",
+    "IRA-SME 39. Çağrısı Başvuruya Açıldı - TÜBİTAK",
+    "TÜİK KOBİ istatistiklerini açıkladı: İşletmelerin yüzde 99,7'sini oluşturuyorlar - Cumhuriyet",
+    "Gaziantepli esnaf, Ali Babacan'a dert yandı: \"Emekliyim çalışıyorum, çalışmasam geçinemem, imkan yok\" - Anka Haber",
+    "KOBİ'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı - CNN Türk",
+    "Bunca olumsuzluğa rağmen girişimcilik ruhu hâlâ çok canlı - Gazete Oksijen"
+  ]
+}
