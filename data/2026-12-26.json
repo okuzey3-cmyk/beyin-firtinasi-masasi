@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-26",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-26",
+  "olusturma": "2026-12-26T13:54+03:00",
+  "karar": {
+    "baslik": "Petek Toz Temizliği Hizmeti",
+    "tek_cumle": "Kışın peteklerde biriken koku yapan tozu, uygun fiyatlı mobil temizlik hizmetiyle temizlemek.",
+    "nasil_para_kazanir": "Müşteriden 1.000 TL'lik sabit ücret alınır, ekipman maliyeti düşük tutulduğunda %20‑30 kar marjı hedeflenir.",
+    "kime_satilir": "Kış aylarında ısıtma sistemini yoğun kullanan apartman sakinleri ve site yönetimleri.",
+    "baslangic_sermayesi": "500 - 2.000 TL",
+    "ilk_adim": "Kendi süpürge ve 400 TL'lik petek fırçası ile iki komşu evde deneme hizmeti verip peşin ödeme alın.",
+    "en_buyuk_risk": "Müşteri talebinin düşük olması ve ödemelerin peşin gelmemesi.",
+    "masanin_ortak_noktasi": "Her üçü de düşük sermayeyle başlayıp pazar kanıtı olmadan büyük yatırım yapmamayı savunuyor.",
+    "gerceklik_puani": 6,
+    "puan_gerekcesi": "Talep belirsiz, ancak düşük başlangıç maliyetiyle test edilebilir.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Kışın kalorifer peteklerinin iç ızgaralarında biriken ve koku yapan tozu temizlemek evlerde büyük dert. Uygun fiyatlı bir el buhar makinesi ve özel fırçayla evlere gidip petek başına toz arındırma hizmeti sunalım. Akşamları ve izin günlerinde site gruplarından randevu toplayarak bu hafta hemen başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu hizmetin gerçek talep ve fiyat duyarlılığını gösteren bir anket ya da ön ödeme sistemi olmadan, 1.000 TL’ye bir evde 30 dakikalık temizlikten ne kadar kazanabilirsiniz? Rekabetçi fiyatlar ve petek temizliği için özel ekipman maliyeti 25.000 TL’yi aşmaz mı? Şimdi başlamak yerine, pazarın aciliyetini kanıtlayan bir pilot grup bulmadan yatırım yapmayı önerir miyim?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Adamın dediği gibi, 25 bin TL’lik makineye atlamak kumar. İlk etapta 500 TL’ye alınacak endüstriyel fırça ve sıradan aspiratörle, site gruplarından üç ev bulup el yordamıyla başla. Kar etmezse paran da senin biter.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Esnaf abim haklı, sıfır riskle başlamak en mantıklısı. Kendi evimizdeki süpürge ve 400 liralık esnek petek fırçasıyla hemen bu hafta sonu komşu siteden iki evde deneme yapalım. Müşteri memnun kalıp parayı peşin verirse, kazandığımızla işi büyütür, ekipmana öyle geçeriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Anket ve peşin ödeme olmadan 1.000 TL’ye 30 dakika temizlikten net kâr %20‑30’da bile kalmaz; ekipman maliyeti 5 000 TL’ye çıktığında geri dönüş 3‑4 ay alır. İlk 3 evde ücretsiz deneme yapıp, memnuniyet ve fiyat onayı alıncaya kadar sermaye harcamayın. Bu adımı kanıtladıktan sonra ölçeklendirme düşünülür.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Ücretsiz deneme, esnafın pulu yutar. İlk evden peşin al, işi yap, sonra ikinci eve referansla git. Kaybın en fazla bir saat zamanın olur, sermaye sıfır.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Derin Bilişim Çağrı E Ticaret Ltd. Şti. - KVKK",
+    "KOBİ'ler 2025'te ihracatın yüzde 33,8'ini, ithalatın yüzde 18,8'ini yaptı - Anadolu Ajansı",
+    "Esnaf ve Sanatkârlar Odaları Birliği temsilcileri, Safranbolu Belediye Başkanı Mimar Elif Köse'yi ziyaret etti - Safranbolu Belediyesi",
+    "Garanti BBVA ve Girişimcilik Vakfı’ndan Kadın Teknoloji Girişimcilerine Özel Program - Fintechtime",
+    "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu - Bloomberght",
+    "IRA-SME 39. Çağrısı Başvuruya Açıldı - TÜBİTAK",
+    "KOBİ'ler ihracatın yüzde 33,8'ini gerçekleştirdi: 2025 verileri açıklandı - CNN Türk",
+    "Borsada şirketlerden peş peşe hamleler: Milyarlık finansman ve yeni iş anlaşmaları - CNBC-e",
+    "Malatya'da konteyner çarşıların elektriği kesildi, tepki gösteren bir esnaf direğe çıktı - Evrensel",
+    "Gaziantepli esnaf, Ali Babacan'a dert yandı: \"Emekliyim çalışıyorum, çalışmasam geçinemem, imkan yok\" - Anka Haber",
+    "İşletmelerin yüzde 99,7'sini KOBİ’ler oluşturuyor - Gaziantep Sabah Gazetesi",
+    "Bunca olumsuzluğa rağmen girişimcilik ruhu hâlâ çok canlı - Gazete Oksijen"
+  ]
+}

@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-26",
+      "tur": "fikir",
+      "tarih": "2026-12-26",
+      "olusturma": "2026-12-26T13:54+03:00",
+      "baslik": "Petek Toz Temizliği Hizmeti",
+      "tek_cumle": "Kışın peteklerde biriken koku yapan tozu, uygun fiyatlı mobil temizlik hizmetiyle temizlemek.",
+      "gerceklik_puani": 6,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-25",
       "tur": "fikir",
       "tarih": "2026-12-25",
@@ -355,5 +365,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-25T14:27+03:00"
+  "guncelleme": "2026-12-26T13:54+03:00"
 }
