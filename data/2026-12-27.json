@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-27",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-27",
+  "olusturma": "2026-12-27T14:04+03:00",
+  "karar": {
+    "baslik": "Mobil Akü Sağlık ve Temizlik",
+    "tek_cumle": "Akşamları evin önünde akü sağlık testi ve temizlik hizmeti sunarak acil ihtiyaç sahiplerine hızlı çözüm sağlamak.",
+    "nasil_para_kazanir": "Hizmet ücreti (≈300 TL) ve temizlik spreyi maliyeti (≈20 TL) arasındaki fark, ayrıca akü değişim komisyonu.",
+    "kime_satilir": "Kışın araçları çalışmayan, acil yardım ve hızlı çözüm arayan bireysel araç sahipleri.",
+    "baslangic_sermayesi": "2.000 - 5.000 TL",
+    "ilk_adim": "Yerel bir akü test cihazı satın alıp, 5-10 komşuya ücretsiz deneme hizmeti sunarak geri bildirim toplamak.",
+    "en_buyuk_risk": "Talebin beklenenden düşük olması ve mevcut bayilerle rekabet.",
+    "masanin_ortak_noktasi": "Hizmetin acil ve kapıdan kapıya olması müşteriye değer katıyor.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Pazar talebi belirsiz, maliyet amortismanı uzun sürebilir.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Akşamları yerinde akü sağlık testi ve kutup başı temizleme hizmeti sunalım. Kışın yolda kalmaktan çekinen araç sahiplerinin aküsünü dijital cihazla kapısında ölçüp temizleyerek servis ücreti kazanırız. İki bin liralık test cihazı ve bakım spreyiyle bu hafta sitelerden müşteri toplayarak hemen başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu akü testi ve temizlik hizmeti için gerçekten bir talep var mı? Cihaz maliyeti 2 bin TL, ama tek seferlik mi yoksa kiralama mı düşünüyoruz, kâr marjı nasıl? Rekabetçi servisler (bayiler, benzin istasyonları) bu alanda zaten var; neden müşteriler bizi tercih etsin?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Bayilerde sıra mı var? Hayır, adam gelir, bakar gider. Biz kapısına gidiyoruz, o tatlı para. Geri kalanı senin sorularında; biz sadece pratikte ne işe yaradığını biliyoruz.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Aynen öyle, kış akşamı kimse sanayiye gitmez, biz ayağına konfor satıyoruz. Cihazı bir kere alıyoruz, sprey maliyeti araç başı yirmi lira ama hizmete üç yüz lira yazarız; net kâr yüksek. Zaten aküsü bitik çıkana da yerel akücülerden komisyonla yenisini bağlayıp ek gelir sağlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Akü testi ve temizlik hizmeti için talep sınırlı; sürücüler genelde bayiyi tercih eder, çünkü aynı anda tamir ve yedek parça alabilirler. 2 000 TL cihazı amortisman süresi 30‑40 hizmete çıkmaz, kâr marjı belirsiz. Şimdi yatırım yapmadan önce pazar araştırması ve pilot deneme zorunlu.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Bayiden farkımız acil ihtiyacın yanıtları. Adam gece araba çalışmıyor, biz yarım saatte oradayız, o anki panik parası bayinin randevusunu yener. Dükkan açmadan, telefonla iş alarak başlayın, sabit gideriniz sıfır olsun.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Derin Bilişim Çağrı E Ticaret Ltd. Şti. - Kişisel Verileri Koruma Kurumu (KVKK)",
+    "Garanti BBVA ve Girişimcilik Vakfı’ndan Kadın Teknoloji Girişimcilerine Özel Program - Fintechtime",
+    "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu - Bloomberght",
+    "IRA-SME 39. Çağrısı Başvuruya Açıldı - TÜBİTAK",
+    "TÜİK KOBİ istatistiklerini açıkladı: İşletmelerin yüzde 99,7'sini oluşturuyorlar - Cumhuriyet",
+    "Haberler - Ankara Büyükşehir Belediyesi",
+    "Malatya'da konteyner çarşıların elektriği kesildi, tepki gösteren bir esnaf direğe çıktı - Evrensel",
+    "Geri manevra yapan aracın altında kalan esnaf yaralandı - NTV Haber",
+    "Vali Dilsiz Esnaf ve Vatandaşlarla Biraraya Geldi - Bitlis Bülten",
+    "KOBİ’lere internetle birlikte güvenlik ve depolama hizmeti - Sabah",
+    "Akbank 2026'da girişimcilik ekosistemini genişletti - Anadolu Ajansı",
+    "Küçük ve Orta Büyüklükteki Girişim İstatistikleri - 2025 - Veri Portalı - TÜİK"
+  ]
+}

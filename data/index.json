@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-27",
+      "tur": "fikir",
+      "tarih": "2026-12-27",
+      "olusturma": "2026-12-27T14:04+03:00",
+      "baslik": "Mobil Akü Sağlık ve Temizlik",
+      "tek_cumle": "Akşamları evin önünde akü sağlık testi ve temizlik hizmeti sunarak acil ihtiyaç sahiplerine hızlı çözüm sağlamak.",
+      "gerceklik_puani": 5,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-26",
       "tur": "fikir",
       "tarih": "2026-12-26",
@@ -365,5 +375,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-26T13:54+03:00"
+  "guncelleme": "2026-12-27T14:04+03:00"
 }
