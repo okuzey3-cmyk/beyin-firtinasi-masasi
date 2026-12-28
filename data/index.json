@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-28",
+      "tur": "fikir",
+      "tarih": "2026-12-28",
+      "olusturma": "2026-12-28T15:57+03:00",
+      "baslik": "Ayakkabı Tabani Koruma Hizmeti",
+      "tek_cumle": "Evden ayakkabı tabanı sararma ve su geçirmezlik hizmeti, tamircilerle ortaklık yaparak sunulur.",
+      "gerceklik_puani": 4,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-27",
       "tur": "fikir",
       "tarih": "2026-12-27",
@@ -375,5 +385,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-27T14:04+03:00"
+  "guncelleme": "2026-12-28T15:57+03:00"
 }

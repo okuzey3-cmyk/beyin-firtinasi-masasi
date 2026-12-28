@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-28",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-28",
+  "olusturma": "2026-12-28T15:57+03:00",
+  "karar": {
+    "baslik": "Ayakkabı Tabani Koruma Hizmeti",
+    "tek_cumle": "Evden ayakkabı tabanı sararma ve su geçirmezlik hizmeti, tamircilerle ortaklık yaparak sunulur.",
+    "nasil_para_kazanir": "Müşteriden alınan hizmet ücreti ve tamircilerle yapılan komisyon üzerinden gelir elde edilir.",
+    "kime_satilir": "Genç çalışanlar ve spor ayakkabı tutkunları, aynı zamanda ayakkabı tamircileri.",
+    "baslangic_sermayesi": "1.000 - 3.000 TL",
+    "ilk_adim": "Yerel ayakkabı tamircileriyle anlaşma yapıp 20 esnafa ücretsiz su itici sprey numunesi dağıtmak.",
+    "en_buyuk_risk": "Müşteri talebinin düşük olması ve mevcut tamirci hizmetleriyle rekabet.",
+    "masanin_ortak_noktasi": "Tamircilerle iş birliği yaparak ortak bir çözüm bulunması gerektiği herkes tarafından kabul edildi.",
+    "gerceklik_puani": 4,
+    "puan_gerekcesi": "Pazar talebi belirsiz ve ölçeklenebilir veri toplamak zor.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Pahalı sneaker ve botlar için evden taban sararma giderme ile su itici koruma hizmeti başlatalım. Gençlere ve çalışanlara yönelik siparişleri sadece WhatsApp ve Instagram’dan toplayıp akşamları teslim alırız. Bin liralık başlangıç kitiyle hemen bu hafta çift başı yüksek kârla kazanmaya başlayabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kim finanse edecek, ne kadar ödeyecek? Tekrar eden müşterileri nasıl tutacağız, sezonluk talep dalgalanması riskini nasıl azaltacağız? İlk haftada hangi somut adımı atacağız, ekip ve ekipman maliyeti ne kadar?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "O taban sarartma işi gerçek değil, kimse ayakkabısını yıpratıp eve göndermez. Şehrin göbeğindeki ayakkabı tamircileri zaten bu işi yapıyor, onlarla anlaş yap. Sen pazar esnafına su itici sprey sat, kâr orada.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın ustam, kimyasalla uğraşıp risk almaktansa tamircilerle rakip değil ortak olalım. Biz fabrikadaki mesai arkadaşlarımızın ve çevremizin ayakkabılarını akşamları toplayıp anlaşmalı lostraya toplu indirimle yaptırır, aradaki komisyonu alırız. Bu hafta tek kuruş harcamadan sadece vardiyadaki arkadaşlardan ilk üç çifti toplayarak sistemi hemen deneriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Finansman net değil; bu modelde kimin yüzde kaç komisyon alacağını, toplam iş hacmini ve gelir payını açıkça belirtmeniz lazım. Vardiyalı çalışanların ayakkabılarını toplama süreci ne kadar zaman alacak, lojistik maliyeti ne kadar ve tekrar eden sipariş garantisi var mı? İlk hafta sadece üç çiftle deneme yapıyorsanız, ölçeklenebilir bir veri elde edemezsiniz; bu denemenin başarısını ölçmek için hangi KPI’ları izleyeceksiniz?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Üç çift ayakkabıyla verim ölçülmez, o bir gırgır. İşin özü toptan su itici sprey satmak ve pazar esnafına yapışmaktır. İlk adımın pazarı gezip yirmi esnafa numune dağıtmaktır.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Derin Bilişim Çağrı E Ticaret Ltd. Şti. - Kişisel Verileri Koruma Kurumu (KVKK)",
+    "SBTÜ Teknopark, İç Anadolu'daki teknoloji ve girişimcilik faaliyetlerine katkı sağlayacak - Anadolu Ajansı",
+    "Garanti BBVA ve Girişimcilik Vakfı’ndan Kadın Teknoloji Girişimcilerine Özel Program - Fintechtime",
+    "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu - Bloomberght",
+    "IRA-SME 39. Çağrısı Başvuruya Açıldı - TÜBİTAK",
+    "TÜİK KOBİ istatistiklerini açıkladı: İşletmelerin yüzde 99,7'sini oluşturuyorlar - Cumhuriyet",
+    "Vali Dilsiz Esnaf ve Vatandaşlarla Biraraya Geldi - Bitlis Bülten",
+    "İSTOÇ'ta esnaf kirayı ödeyemiyor: Bir dönem hava parası verilen çarşıda yaklaşık 900 dükkân kiralık - T24",
+    "İSTANBUL- Bakan Bolat, Ahi Esnaf Beratı Takdim Töreni'nde konuştu - DHA | Demirören Haber Ajansı",
+    "Küçük ve Orta Büyüklükteki Girişim İstatistikleri - 2025 - Veri Portalı - TÜİK",
+    "KOBİ’lere internetle birlikte güvenlik ve depolama hizmeti - Sabah",
+    "Yiğiner: \"Esnaf ve sanatkarlarımız ülkemizin omurgasıdır\" - Mersin Time"
+  ]
+}
