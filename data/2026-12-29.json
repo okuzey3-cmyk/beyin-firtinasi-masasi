@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-29",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-29",
+  "olusturma": "2026-12-29T15:19+03:00",
+  "karar": {
+    "baslik": "QR Kodlu Misafir Rehberi",
+    "tek_cumle": "Ev sahiplerine, QR kodlu kartlarla yerel öneri ve hizmet rehberi sunarak ek gelir sağlayan bir paket.",
+    "nasil_para_kazanir": "Kart başına satış ve rehberde yönlendirdiği yerel esnafa komisyon alınır.",
+    "kime_satilir": "Airbnb ve butik pansiyon sahipleri, misafir deneyimini artırmak isteyen küçük konaklama işletmeleri.",
+    "baslangic_sermayesi": "2.000 - 5.000 TL",
+    "ilk_adim": "Laminasyonlu örnek kartları hazırlayıp, 5 yerel ev sahibine ücretsiz deneme olarak sunmak.",
+    "en_buyuk_risk": "Misafirlerin QR kodu tarama isteksizliği ve mevcut ücretsiz WhatsApp çözümlerinin tercih edilmesi.",
+    "masanin_ortak_noktasi": "Üç taraf da hizmetin düşük maliyetli ve uygulanabilir olduğu konusunda hemfikir.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Pazar talebi belirsiz ve rekabet güçlü, ancak düşük başlangıç maliyeti deneme imkanı sunuyor.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Airbnb ve butik pansiyon sahiplerine, ev kurallarını ve yakındaki önerilen esnafı gösteren karekodlu dijital misafir rehberleri hazırlayabiliriz. İşi telefondan ücretsiz şablonlarla yönetip tasarım başına sabit bir ücret kazanırız. Bu hafta platformlardaki ev sahiplerine ulaşıp hazırladığımız örnek rehberi sunarak hemen müşteri bulabiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu hizmeti kim ödeyecek, ev sahipleri mi yoksa misafirler mi, ve ne kadar almayı planlıyorsunuz? Rekabet olarak benzer QR‑rehberleri sunan yerel ajanslar var; onlardan nasıl ayrışacaksınız? Şimdi harekete geçmek için somut bir pazarlama bütçesi ve ilk 5 müşterinin taahhüdü var mı?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abartma, ev sahibi o karekod için para vermez, zaten WhatsApp'tan her şeyi soruyor. Pahalı QR kod basımı da gereksiz, telefonunu kaldırıp bakan yok. Bu işi yaptırana kadar üç müşteri kaçırıp sermayeni boşa harcarsın.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Pahalı baskıya gerek yok, masaya koymalık laminasyonlu tek bir kart sadece elli lira. Ev sahiplerine bunu \"gece yarısı gelen Wi-Fi ve kombi sorularından kurtulun\" diyerek dört yüz liraya satarız. Üstelik rehbere eklediğimiz mahalledeki kahvaltıcı veya taksiciden de misafir yönlendirdikçe ufak komisyonlar alarak geliri katlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde iki belirsizlik var: komisyon oranları ne kadar, misafirler gerçekten QR‑kodlu kartı okur mu, ve yerel rehber hizmeti sunan ücretsiz WhatsApp gruplarıyla nasıl rekabet edeceksiniz? 400 TL karşılığında bir kart satıp, komisyonla kar elde etmek için kaç satışa ve yönlendirmeye ihtiyacınız var, ve bunu bir hafta içinde kanıtlayabilecek misiniz? Şu anki plan net bir maliyet‑kazanç hesabı ve ön sipariş garantisi olmadan yatırım riski yüksek. Bu yüzden bu aşamada finansman sağlamam.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "O QR kartı masada toz toplar, kimse okumaz. Misafir halıyı kirletir, ev sahibi WhatsApp'tan seninle değil doğrudan çaycıyla konuşur. Bu işi bırak, gerçek para \"ev sahibiye yerel anahtar teslimi paketi\" satmakta: çaycı numarası, temizlikçi referansı ve acil tamirci.\n\n400 TL'ye bu paketi WhatsApp'tan satarsın. Bütçen sıfır, müşteri bu hafta kapını çalar.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Kamuoyu Duyurusu (Veri İhlali Bildirimi) – Derin Bilişim Çağrı E Ticaret Ltd. Şti. - Kişisel Verileri Koruma Kurumu (KVKK)",
+    "SBTÜ Teknopark, İç Anadolu'daki teknoloji ve girişimcilik faaliyetlerine katkı sağlayacak - Anadolu Ajansı",
+    "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu - Bloomberght",
+    "Türkiye'nin e - ticaret hacmi bu yıl 5 trilyon TL'yi aşacak - Foreks.com",
+    "TÜİK KOBİ istatistiklerini açıkladı: İşletmelerin yüzde 99,7'sini oluşturuyorlar - Cumhuriyet",
+    "Geri manevra yapan aracın altında kalan esnaf yaralandı - NTV Haber",
+    "İSTOÇ'ta esnaf kirayı ödeyemiyor: Bir dönem hava parası verilen çarşıda yaklaşık 900 dükkân kiralık - T24",
+    "Genç 10 maddelik paketi açıkladı! Esnaf ve vatandaşa destek önerileri - Kayseri Haber",
+    "Küçük ve Orta Büyüklükteki Girişim İstatistikleri - 2025 - Veri Portalı - TÜİK",
+    "KOBİ’lere internetle birlikte güvenlik ve depolama hizmeti - Sabah",
+    "Girişimlerin yüzde yüzüne yakını KOBİ - Bartın Hergün Gazetesi",
+    "İşverenleri İlgilendiren 45 Yeni İş Güvenliği Adımı - Alomaliye"
+  ]
+}

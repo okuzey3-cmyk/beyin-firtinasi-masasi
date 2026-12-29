@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-29",
+      "tur": "fikir",
+      "tarih": "2026-12-29",
+      "olusturma": "2026-12-29T15:19+03:00",
+      "baslik": "QR Kodlu Misafir Rehberi",
+      "tek_cumle": "Ev sahiplerine, QR kodlu kartlarla yerel öneri ve hizmet rehberi sunarak ek gelir sağlayan bir paket.",
+      "gerceklik_puani": 5,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-28",
       "tur": "fikir",
       "tarih": "2026-12-28",
@@ -385,5 +395,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-28T15:57+03:00"
+  "guncelleme": "2026-12-29T15:19+03:00"
 }
