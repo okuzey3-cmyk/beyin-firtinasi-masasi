@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-30",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-30",
+  "olusturma": "2026-12-30T14:46+03:00",
+  "karar": {
+    "baslik": "Stüdyo Çorap Dağıtım Modeli",
+    "tek_cumle": "Stüdyo girişinde kilitli kutulara konulan kaydırmaz çorapları doğrudan satıp komisyon almak.",
+    "nasil_para_kazanir": "Her satılan çoraptan %30‑35 kar marjı ve stüdyoya %5‑10 komisyon.",
+    "kime_satilir": "Reformer pilates stüdyoları üyeleri ve yeni başlayanlar.",
+    "baslangic_sermayesi": "3.000 - 5.000 TL",
+    "ilk_adim": "Üç yakın stüdyoya 50 çoraplık kilitli kutu gönderip ödeme entegrasyonunu test etmek.",
+    "en_buyuk_risk": "Stok kaybı ve hasar sorumluluğu tamamen girişimcinin üzerine düşüyor.",
+    "masanin_ortak_noktasi": "Herkes düşük kar marjı ve operasyonel zorluğu kabul ediyor.",
+    "gerceklik_puani": 4,
+    "puan_gerekcesi": "Kâr potansiyeli düşük, risk yüksek ve ölçeklenebilirlik sınırlı.",
+    "karar": "Uzak dur",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Reformer pilates stüdyolarında kaydırmaz çorap zorunlu ama üyeler genelde unutuyor; toptan alacağımız çorapları civardaki stüdyolara emanet stant olarak bırakabiliriz. Salonlar sıfır maliyetle komisyon kazanır, biz de ürün başına net kâr alırız. Telefondan haftalık stok takibiyle mesai çıkışlarında hemen bu hafta başlatabileceğimiz pratik bir model.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu çorap modeli için net kâr marjı ne kadar? Stok taşıma ve hasar riskini kim karşılayacak, siz mi yoksa stüdyo? İlk hafta için gerekli sermaye ve lojistik planı tam olarak nedir?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Kardeşim, stüdyo sahibi senin çorabını satmakla uğraşmaz, o zaten mağdur. Sen gidip \"ben senin bu işini üstlenirim\" de, müşteriye sen sat, kasaya sen koy. İlk hafta üç stüdyo kapısını çal, numara ver, stok taşıma derdi yok.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın, stüdyoya hiç iş yüklemeyeceğiz; kasaya üzerinde karekod olan şık, kilitli bir kutu koyacağız. Müşteri ödemesini doğrudan telefondan bize geçecek, biz de haftalık sayımda stüdyonun komisyonunu anında hesabına atacağız. Bu hafta 3 bin lirayla 50 çorap alıp yakındaki üç salonda hemen test edebiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kâr marjı %30‑35 hedefliyorsun, yani 3 000 TL’ye 50 çorap alıp 4 000‑4 200 TL gelir elde edeceksin; stok kaybı ve hasar riski tamamen senin sorumluluğun, çünkü kutu kilitli olsa bile çoraplar senin envanterinde kalıyor. Haftalık 5 TL‑10 TL arası taşıma ve kutu maliyeti eklenince, ilk hafta 2 000‑2 500 TL net kar beklemek gerçekçi değil; ayrıca stüdyo komisyonu ve ödeme entegrasyonu için ek yazılım ya da API ücreti çıkabilir. Bu belirsizlikler ve düşük ölçekle 1‑2 ay içinde kâra ulaşma ihtimali düşük, bu yüzden bu projeye yatırım yapmamı istemiyorum.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Söylediklerin doğru, bu işte kâr zayıf. Ama senin gibi oturup hesap yapan biri bu işi yapmaz, bu işi yapacak olanın ayağı çabuk, dili tatlı olmalı. Sen yatırımcıysan bu işi yapma, senin yerinde ben olsa olayım bir stüdyoya girer, çorapların yarısını satamam bile, üçüncü ayda çıkarım yoluma giderim.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Ticaret Bakanı Ömer Bolat, Ahi Esnaf Beratı Takdim Töreni'nde Konuştu - T.C. Ticaret Bakanlığı",
+    "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman - Anadolu Ajansı",
+    "KOBİ’lerin ekonomik gücü 10 yılda erozyona uğradı - Ekonomi Gazetesi",
+    "Küçük ve Orta Büyüklükteki Girişim İstatistikleri - 2025 - Veri Portalı - TÜİK",
+    "Türkiye'deki girişimlerin yüzde 99,7'sini KOBİ'ler oluşturdu - Bloomberght",
+    "Türkiye'nin e - ticaret hacmi bu yıl 5 trilyon TL'yi aşacak - Foreks.com",
+    "TÜİK KOBİ istatistiklerini açıkladı: İşletmelerin yüzde 99,7'sini oluşturuyorlar - Cumhuriyet",
+    "Haberler - Ankara Büyükşehir Belediyesi",
+    "Geri manevra yapan aracın altında kalan esnaf yaralandı - NTV Haber",
+    "Emekli, işsiz, esnaf... Saadet Partisi’nden “Bu Ses Türkiye” videosu - Independent Türkçe",
+    "Fon mağduru esnaf 35 çalışanını çıkardığı mağazasından Erdoğan’a seslendi: Koyu bir AK Partiliydim, beni ne hale getirdiniz? - KARAR",
+    "Girişimlerin yüzde yüzüne yakını KOBİ - Bartın Hergün Gazetesi"
+  ]
+}

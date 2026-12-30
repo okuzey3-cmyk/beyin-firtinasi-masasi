@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2026-12-30",
+      "tur": "fikir",
+      "tarih": "2026-12-30",
+      "olusturma": "2026-12-30T14:46+03:00",
+      "baslik": "Stüdyo Çorap Dağıtım Modeli",
+      "tek_cumle": "Stüdyo girişinde kilitli kutulara konulan kaydırmaz çorapları doğrudan satıp komisyon almak.",
+      "gerceklik_puani": 4,
+      "karar": "Uzak dur"
+    },
+    {
       "id": "2026-12-29",
       "tur": "fikir",
       "tarih": "2026-12-29",
@@ -395,5 +405,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-29T15:19+03:00"
+  "guncelleme": "2026-12-30T14:46+03:00"
 }
