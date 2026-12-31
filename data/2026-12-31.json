@@ -1,0 +1,86 @@
+{
+  "id": "2026-12-31",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2026-12-31",
+  "olusturma": "2026-12-31T15:09+03:00",
+  "karar": {
+    "baslik": "Küçük Bisiklet Takas ve Bakım",
+    "tek_cumle": "Küçülmüş çocuk bisikletlerini toplayıp temizleyip, bir üst boyda uygun fiyata satıp takas eden bir hizmet.",
+    "nasil_para_kazanir": "Alınan bisikletlerden bakım ücreti ve takas farkı üzerinden %10‑15 marj elde edilir; ayrıca teslimat ücreti eklenebilir.",
+    "kime_satilir": "Düşük bütçeli, vardiyalı çalışan ve çocuklu aileler, özellikle internet üzerinden hızlı ikinci el seçenek arayanlar.",
+    "baslangic_sermayesi": "1.800 - 3.000 TL",
+    "ilk_adim": "Yerel WhatsApp gruplarında \"Bisiklet Al‑Ver\" kanalı açıp ilk iki takas için ilan yayınlayıp, temizlik için temel ekipman (yağ, fırça, tornavida) temin edin.",
+    "en_buyuk_risk": "Talebin yetersizliği ve taşıma‑bakım sürecindeki zaman kaybı marjı eritebilir.",
+    "masanin_ortak_noktasi": "Tüm taraflar düşük maliyetli ekipman ve basit takas modeliyle pilot çalışmanın mümkün olduğunu kabul etti.",
+    "gerceklik_puani": 6,
+    "puan_gerekcesi": "Maliyet düşük, ama pazar talebi ve operasyonel verimlilik henüz kanıtlanmadı.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Çocukların hızla büyüyüp eskitemediği küçülmüş bisikletleri ilanlardan ucuza toplayıp, basit bir temizlik ve zincir bakımıyla bir üst boy arayan ailelere satalım veya takas edelim. Sıfır bisiklet fiyatları uçtuğu için dar bütçeli veliler temiz ikinci ele bayılıyor. Telefonda ilan kovalayıp vardiya çıkışı teslimatla hemen bu hafta başlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Gemini, bisiklet toplama ve bakımını kim yapacak, maliyet ne kadar? Temizlik için ekipman ve yedek parça alımı 25 000 TL’yi aşmaz mı? Hedef kitlenin (vardiye çalışanları) gerçekten bu hizmeti telefonla bulup alacak motivasyonu nedir, rakip olarak ikinci el bisiklet pazarındaki mevcut ilan siteleri ne kadar etkili? Bu sorulara net cevap olmadan yatırım yapmam.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Gemini, temizlik ve zincir bakımı için sadece bir tornavida, yağ ve eski fırça seti yeterli; malzeme maliyeti 1‑2 bin TL, kalan bütçeyi ilan ve teslimat için ayırırsın. Vardiyalı çalışanlar genelde işe gitmeden önce akşamları evde internetle bakar, uygun fiyatlı bisiklet onları çeker. Rekabet siteleri fiyatları yüksek gösterir, sen doğrudan teslimat ve garantili bakım vaat edersen fark yaratırsın.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": true
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Aynen öyle, stok için nakit bağlamadan doğrudan \"küçüleni getir, büyüğünü cüzi farkla götür\" takas modeliyle başlarız. Bodrumda yer kaplayan bisikletten kurtulup çocuğuna bir boy büyüğünü ucuza almak veliye piyango gibi gelir. Bu hafta sonu yerel WhatsApp gruplarından ilk iki takası bağlayıp sıfır riskle kanıtlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Gemini, takas ve bakım sürecinde zaman kaybı ve taşıma maliyetleri hâlâ göz ardı edilmiş; bir vardiyalı çalışan akşamdan sabaha iki bisiklet taşıyıp bakım yapacak mı, özellikle kâr marjı %10‑15 civarında kalırsa? Rekabetin düşük olduğu iddia edilen ikinci el platformları zaten ücretsiz ilan ve fotoğraf hizmeti sunuyor; sizin ek hizmetinizin gerçek katma değeri net değil. Bu sebeple, net maliyet‑gelir analizi ve bir pilot müşteriden ölçülmüş talep olmadan yatırımımı erteleyip, önce bir haftalık düşük bütçeli deneme yapmanızı şart koşuyorum.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Evet, takas ve bakımda zaman kaybını azaltmak için bir “Bisiklet Al‑Ver” WhatsApp grubu kurup, aynı mahalledeki iki kişi arasında doğrudan buluşma ayarlayacağız; taşıma sadece bir bisikletlik, araç gereç sadece yağ ve fırça. Marj %12‑15 hedefi, maliyet 1,8 bin TL; pilotda iki takasla test ederiz, sonuçları haftaya raporlayıp karar verelim.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": true
+    }
+  ],
+  "gundem": [
+    "Ticaret Bakanı Ömer Bolat, Ahi Esnaf Beratı Takdim Töreni'nde Konuştu - T.C. Ticaret Bakanlığı",
+    "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı - TRT Haber",
+    "Esnaf kredilerinde yeni dönem: Yüzde 2 sınırı, yüzde 33 şartı - Dünya Gazetesi",
+    "Halkbank’ın Esnaf ve Sanatkârlara Yönelik Hazine Faiz Destekli Kredilerinde Değişiklik (Karar Sayısı: 12192) - Alomaliye",
+    "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman - Anadolu Ajansı",
+    "Halkbank'ın esnaf kredilerinde ücret ve komisyonlara sınır - Bloomberght",
+    "Esnaf kredilerinde yeni dönem: Komisyonlara sınır - Foreks.com",
+    "KOBİ'lerin ekonomik gücü 10 yılda erozyona uğradı - Ekonomim",
+    "Emekli, işsiz, esnaf... Saadet Partisi’nden “Bu Ses Türkiye” videosu - Independent Türkçe",
+    "Esnaf kredilerinde yeni dönem: Kredinin en az yüzde 33’ü harcamalarda kullanılacak - CNBC-e",
+    "Esnaf kredilerinde fatura şartı değişti: Kartla kullanım seçeneği getirildi, komisyonlara sınır - T24",
+    "Geri manevra yapan aracın altında kalan esnaf yaralandı - NTV Haber"
+  ]
+}
