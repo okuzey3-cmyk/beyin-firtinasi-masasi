@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2027-01-01",
+      "tur": "fikir",
+      "tarih": "2027-01-01",
+      "olusturma": "2027-01-01T15:34+03:00",
+      "baslik": "Sesli Anı Telefonu Kiralama",
+      "tek_cumle": "Nişan ve butik düğünlerde, elden teslim edilen nostaljik anı telefonları kiralayarak sesli tebrik köşesi sunmak.",
+      "gerceklik_puani": 5,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2026-12-31",
       "tur": "fikir",
       "tarih": "2026-12-31",
@@ -415,5 +425,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2026-12-31T15:09+03:00"
+  "guncelleme": "2027-01-01T15:34+03:00"
 }

@@ -1,0 +1,86 @@
+{
+  "id": "2027-01-01",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2027-01-01",
+  "olusturma": "2027-01-01T15:34+03:00",
+  "karar": {
+    "baslik": "Sesli Anı Telefonu Kiralama",
+    "tek_cumle": "Nişan ve butik düğünlerde, elden teslim edilen nostaljik anı telefonları kiralayarak sesli tebrik köşesi sunmak.",
+    "nasil_para_kazanir": "Günlük kiralama ücreti alınır, yerel organizatörlerden komisyon elde edilir.",
+    "kime_satilir": "Butik düğün ve nişan organizatörleri ile bütçe odaklı çiftler.",
+    "baslangic_sermayesi": "5.000 - 10.000 TL",
+    "ilk_adim": "Yerel bir organizatörle anlaşma yapıp bir demo cihazını dükkâna getirerek ilk kiralamayı sağlamaktır.",
+    "en_buyuk_risk": "Kargo ve bakım maliyetlerinin kiralama gelirini aşması.",
+    "masanin_ortak_noktasi": "Her üç taraf da maliyet ve talep açısından temkinli yaklaşmaktadır.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Maliyet yüksek, talep belirsiz, ancak düşük ölçekli bir pilot mümkün.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Nişan ve butik düğünler için davetlilerin sesli tebrik bıraktığı nostaljik anı telefonu kiralama hizmeti başlatalım. Cihazı kargoyla veya elden etkinlik sahibine ulaştırıp gün başına kiralama bedeliyle para kazanacağız. Vardiya dışında kargoyu hazırlayıp ses kayıtlarını Drive'la ileterek tüm süreci sadece cep telefonundan rahatça yönetebiliriz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde cihaz temini, kargo ve bakım maliyetleri ne kadar? Kiralama fiyatını rakip sesli mesaj uygulamalarıyla nasıl rekabet ettireceğiz? İlk hafta için kaç birim kiralamayı hedefliyorsunuz ve kâra ne zaman ulaşılacak?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Cihaz satın almak baştan sermayeyi yiyor, kargo ücreti de kârı eritir. İlk hafta üç talep bulursan bile kargoda bekleyecek, müşteri ensesinde kalır. Bırak bu işi, el basmak lazım.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Kargoyu tamamen devreden çıkarıp ilk etapta sadece kendi şehrimizde, elden teslim modeliyle başlayalım. Tek bir nostaljik cihazı 4-5 bin liraya hazırlayıp yerel organizatörlerle komisyonlu çalışırsak sıfır kargo maliyetiyle ilk haftadan kiralamaya başlarız. İnsanlar bunu sadece ses için değil, masada şık bir dekoratif anı köşesi sunduğu için istiyor.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kiralama fiyatını 150 TL/ gün olarak belirlesek, cihaz başına 4 500 TL maliyet ve %15 bakım/temizlik masrafını eklediğimizde, haftada 5 kiralama ile hâlâ negatif akışta kalacağız; kâr marjını nasıl yükselteceksiniz? Şehrinizde benzer bir “sesli anı köşesi” hizmeti sunan yerel rakip var mı, yoksa bu tamamen yeni bir ihtiyaç mı? İlk hafta 3‑5 kiralama hedefi gerçekçi mi, yoksa daha yüksek bir talep bekleyip sermayeyi boşa harcayacağız?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Bu rakamlar kulağa hoş gelse de gerçekte 150 TL ile ne cihazı ne de emeği kurtarırsın. Düğün sahipleri şık detay için para verir ama ucuzluk için değil. İlk kez elden teslim yapacaksan, cihazı dükkâna getirip canlı demo göster, herkesi şaşırt, sonra komisyonla sat.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Ticaret Bakanı Ömer Bolat, Ahi Esnaf Beratı Takdim Töreni'nde Konuştu - T.C. Ticaret Bakanlığı",
+    "Esnaf kredilerinde yeni dönem: Yüzde 2 sınırı, yüzde 33 şartı - Dünya Gazetesi",
+    "Esnaf odalarında kayıt ücreti ve aidat oranları belirlendi - Bloomberght",
+    "Halkbank’ın Esnaf ve Sanatkârlara Yönelik Hazine Faiz Destekli Kredilerinde Değişiklik (Karar Sayısı: 12192) - Alomaliye",
+    "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı - TRT Haber",
+    "Türk Yatırım Fonundan Özbekistan'daki KOBİ'lere yönelik 10 milyon dolarlık finansman - Anadolu Ajansı",
+    "Esnaf kredilerinde yeni dönem: Komisyonlara sınır - Foreks.com",
+    "KOBİ'lerin ekonomik gücü 10 yılda erozyona uğradı - Ekonomim",
+    "ATO'dan esnaf kredisi çağrısı: Tacirler de destek kapsamına alınsın - CNBC-e",
+    "Emekli, işsiz, esnaf... Saadet Partisi’nden “Bu Ses Türkiye” videosu - Independent Türkçe",
+    "Erhürman, Arasta’da esnaf ve yurttaşlarla yeni yıl dileklerini paylaştı - Kıbrıs Postası",
+    "KOBİ'ler güç kaybediyor, ekonominin orta direği eriyor! - Haber Global"
+  ]
+}
