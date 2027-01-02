@@ -1,6 +1,16 @@
 {
   "gunler": [
     {
+      "id": "2027-01-02",
+      "tur": "fikir",
+      "tarih": "2027-01-02",
+      "olusturma": "2027-01-02T14:18+03:00",
+      "baslik": "Mahalle Kuponlu Ortak Reklam",
+      "tek_cumle": "Mahalle esnafının broşür ve dijital kuponları üzerinden her satıştan sabit bir komisyon alınarak ortak bir reklam platformu oluşturulur.",
+      "gerceklik_puani": 5,
+      "karar": "Şartlı evet"
+    },
+    {
       "id": "2027-01-01",
       "tur": "fikir",
       "tarih": "2027-01-01",
@@ -425,5 +435,5 @@
       "karar": "Şartlı evet"
     }
   ],
-  "guncelleme": "2027-01-01T15:34+03:00"
+  "guncelleme": "2027-01-02T14:18+03:00"
 }

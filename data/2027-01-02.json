@@ -1,0 +1,86 @@
+{
+  "id": "2027-01-02",
+  "tur": "fikir",
+  "soru": "",
+  "tarih": "2027-01-02",
+  "olusturma": "2027-01-02T14:18+03:00",
+  "karar": {
+    "baslik": "Mahalle Kuponlu Ortak Reklam",
+    "tek_cumle": "Mahalle esnafının broşür ve dijital kuponları üzerinden her satıştan sabit bir komisyon alınarak ortak bir reklam platformu oluşturulur.",
+    "nasil_para_kazanir": "Her kullanılan indirim kodu ya da kupon için sabit bir ücret (ör. 5 TL) tahsil edilir; ayrıca broşür dağıtımından küçük bir sabit ücret alınabilir.",
+    "kime_satilir": "Düşük bütçeli mahalle esnafı ve bölge sakinleri, özellikle sık alışveriş yapanlar.",
+    "baslangik_sermayesi": "3.000 - 6.000 TL",
+    "ilk_adim": "İlk 5 esnafa WhatsApp grubu üzerinden indirim kodu sistemi tanıtıp, broşür taslağını ve kupon şablonlarını hazırlayın.",
+    "en_buyuk_risk": "Kuponların düşük kullanım oranı nedeniyle gelir akışının belirsiz kalması.",
+    "masanin_ortak_noktasi": "Esnafın ön ödeme yapmadan sıfır riskle müşteri kazanması gerektiği.",
+    "gerceklik_puani": 5,
+    "puan_gerekcesi": "Kâr marjı düşük, dönüşüm oranı net değil, ancak uygulanabilir bir deneme aşaması var.",
+    "karar": "Şartlı evet",
+    "baskan": "GPT",
+    "baskan_model": "openai/gpt-oss-120b"
+  },
+  "tartisma": [
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Mahalledeki berber, terzi ve fırın gibi esnafların kampanyalarını tek bir ortak el ilanında toplayıp binalara dağıtalım. Bireysel reklam bütçesi olmayan esnaf maliyeti bölüşerek mahalleliye doğrudan ulaşır. Biz de yer alan her dükkandan ilan başı sabit ücret alarak haftalık düzenli kazanç sağlarız.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Bu modelde ilan başı sabit ücret ne kadar? Esnafın bu harcaması, zaten düşük bütçeli oldukları için gerçekçi mi? Reklam dağıtımının maliyeti, kar marjını aşmazsa nasıl sürdürülebilir?",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi, esnafın cepte bir lirası yok, ekstra para vermeye katlanmaz. Sen bunun yerine mahallelinin o esnaftan alacağı bir ürüne küçük bir komisyon kesince iş döner. Yoksa o el ilanı çöpe atılır, kimse bakmaz.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    },
+    {
+      "kim": "gemini",
+      "ad": "Gemini",
+      "rol": "Hevesli girişimci",
+      "metin": "Haklısın abi, o zaman peşin ücreti kaldıralım; broşürün arkasına nöbetçi eczane ve acil numaraları basıp çöpe gitmesini önleyelim. Dükkanlara da özel koparılabilir indirim kuponu koyarız, esnaf sadece o kuponla gelen müşteriden bize ufak bir pay verir. Böylece esnaf sıfır riskle müşteri kazanır, biz de sürümden yürürüz.",
+      "model": "gemini-flash-latest",
+      "yedek": false
+    },
+    {
+      "kim": "gpt",
+      "ad": "GPT",
+      "rol": "Şüpheci yatırımcı",
+      "metin": "Kupon üzerinden yüzde 2‑3 komisyon, esnafın maliyetini sıfıra indirirken bizim kâr marjını nasıl koruyacağız? Kuponların kullanılma oranı düşükse, haftalık gelirimiz belirsiz kalır; dağıtım maliyetini de eklediğimizde sürdürülebilirlik şüpheli. Bu model, düşük bütçeli esnaf için risk almadan gelir elde etmeyi vaat ediyor, ama gerçekçi bir dönüşüm oranı ve net kâr hesabı olmadan yatırım çekmez.",
+      "model": "openai/gpt-oss-120b",
+      "yedek": false
+    },
+    {
+      "kim": "esnaf",
+      "ad": "Qwen",
+      "rol": "Sahadaki esnaf",
+      "metin": "Abi, kupon basımı uğraştan çok, esnafın kendi cep telefonundan attığı indirim kodunu senin WhatsApp grubuna yazması yeter. Biz o kodu kullanan her satıştan sabit beş lira alalım, esnaf da müşteri kaynağını senden bilsin.",
+      "model": "qwen/qwen3.8-27b",
+      "yedek": false
+    }
+  ],
+  "gundem": [
+    "Hazine faiz destekli esnaf kredilerine kullanım kolaylığı - TRT Haber",
+    "Ticaret Bakanı Ömer Bolat, Ahi Esnaf Beratı Takdim Töreni'nde Konuştu - T.C. Ticaret Bakanlığı",
+    "Esnaf kredilerinde yeni dönem: Yüzde 2 sınırı, yüzde 33 şartı - Dünya Gazetesi",
+    "Halkbank’ın Esnaf ve Sanatkârlara Yönelik Hazine Faiz Destekli Kredilerinde Değişiklik (Karar Sayısı: 12192) - Alomaliye",
+    "Esnaf odalarında kayıt ücreti ve aidat oranları belirlendi - Bloomberght",
+    "Beyrut'ta Hükümet Sarayı çevresindeki olaylar nedeniyle mahalleli gazdan, esnaf müşteri kaybından şikayetçi - Anadolu Ajansı",
+    "KOBİ'lerin ekonomik gücü 10 yılda erozyona uğradı - Ekonomim",
+    "ATO'dan esnaf kredisi çağrısı: Tacirler de destek kapsamına alınsın - CNBC-e",
+    "Esnaf kredilerinde yeni dönem: Komisyonlara sınır - Foreks.com",
+    "Emekli, işsiz, esnaf... Saadet Partisi’nden “Bu Ses Türkiye” videosu - Independent Türkçe",
+    "Fon mağduru esnaf 35 çalışanını çıkardığı mağazasından Erdoğan’a seslendi: Koyu bir AK Partiliydim, beni ne hale getirdiniz? - KARAR",
+    "İrlandalı boksör son raundu da kazandı... Esnaf 92 bin lira tazminat ödeyecek - Hürriyet"
+  ]
+}
